@@ -17,11 +17,9 @@ Tested on an M4 Max with macOS 27.0 and MetalSharp Wine 5.0 (wine-11.20).
 
 ## Install
 
-In Terminal:
+In Terminal, from your checkout of this project:
 
 ```bash
-git clone https://github.com/artgonz138/mtgo-macos-arm64.git ~/mtgo-macos-arm64
-cd ~/mtgo-macos-arm64
 bash install.sh
 ```
 
@@ -31,13 +29,15 @@ When the "Magic The Gathering Online" install dialog appears, click **Install**.
 
 After that, start MTGO with **~/Applications/MTGO.app** (or Spotlight: "MTGO"). The launcher checks for MTGO updates every time it starts, like the Windows client.
 
-The installer is safe to re-run. Finished steps are skipped, and anything missing is repaired.
+Both launchers request the initial manifest over HTTPS. Re-run setup to regenerate an existing launcher. Daybreak's current manifest still specifies an HTTP update URL, which ClickOnce uses for subsequent requests.
+
+You can re-run the installer to repair missing files. If you already have a different MetalSharp-Wine release in `~/Applications/MetalSharp-Wine.app`, move that app aside before re-running. The installer keeps the existing Wine prefix.
 
 ### What the installer does
 
 1. Checks for Apple Silicon and macOS 26.4+, then installs `cabextract` and `sevenzip` with Homebrew.
-2. Downloads the latest signed and notarized MetalSharp-Wine release into `~/Applications` and verifies its signature.
-3. Creates a dedicated Windows environment (a "prefix") at `~/.wine-mtgo-arm64`, then uses [winetricks](https://github.com/Winetricks/winetricks) to install the core fonts and **.NET Framework 4.8**.
+2. Checks the pinned MetalSharp-Wine 7.0 archive's SHA-256 before unpacking it, then verifies the bundle's signature, publisher, and macOS distribution policy before installing it into `~/Applications`. An existing bundle must pass the same bundle checks.
+3. Creates a dedicated Windows environment (a "prefix") at `~/.wine-mtgo-arm64`, then uses a pinned, checksum-verified [Winetricks](https://github.com/Winetricks/winetricks) release to install the core fonts and **.NET Framework 4.8**.
 4. **Restores the .NET system files the installer skips under ARM64 Wine** (see below). They're unpacked from Microsoft's own .NET 4.0 and 4.8 installers, which are checksum-verified.
 5. Applies the MTGO settings: software rendering for WPF, Retina off, sound off, Windows 10 mode, and Microsoft's ClickOnce handler.
 6. Precompiles the .NET libraries (`ngen`) to cut in-game stutter.
@@ -96,7 +96,7 @@ The installer extracts all 20 files from `netfx_Core.mzz` (.NET 4.0) and `netfx_
 
 - **Install log:** `~/.mtgo-arm64/install.log`. **Game log:** `~/.mtgo-arm64/mtgo.log`.
 - **Recording a problem:** `bash tools/debug-session.sh` restarts MTGO with Wine error and Mac-driver tracing on. Press Return in Terminal each time the problem happens, then type `q` when you're done. It prints a summary of CPU load and window events around each mark, and copies it to the clipboard. Logs can reach a few hundred MB; delete them with `rm -rf ~/.mtgo-arm64/debug`.
-- **"macOS cannot verify MetalSharp-Wine":** System Settings → Privacy & Security → Open Anyway.
+- **MetalSharp-Wine verification failed:** Check `~/.mtgo-arm64/install.log` for the failed check. If the existing bundle is from a different release, move it aside and re-run the installer to fetch the pinned release.
 
 ## Uninstall
 

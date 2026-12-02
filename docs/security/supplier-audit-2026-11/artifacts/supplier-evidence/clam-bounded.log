@@ -1,0 +1,3 @@
+/client/MTGO.exe: Heuristics.Limits.Exceeded.MaxScanTime FOUND
+/client/Card.dll: Heuristics.Limits.Exceeded.MaxScanTime FOUND
+/client/WotC.MtGO.Client.Model.Home.dll: Heuristics.Limits.Exceeded.MaxScanTime FOUND

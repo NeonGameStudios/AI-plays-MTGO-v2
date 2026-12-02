@@ -1,0 +1,14 @@
+/winetricks/dotNetFx40_Full_x86_x64.exe: OK
+/winetricks/ndp48-x86-x64-allos-enu.exe: OK
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3628278
+Engine version: 1.5.4
+Scanned directories: 0
+Scanned files: 2
+Infected files: 0
+Data scanned: 125.09 MiB
+Data read: 117.47 MiB (ratio 1.06:1)
+Time: 102.153 sec (1 m 42 s)
+Start Date: 2026:11:18 20:52:55
+End Date:   2026:11:18 20:54:37

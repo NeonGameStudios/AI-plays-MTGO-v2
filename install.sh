@@ -19,9 +19,14 @@ PREFIX="${MTGO_PREFIX:-$HOME/.wine-mtgo-arm64}"
 APPDIR="$HOME/Applications"
 WORK="$HOME/.mtgo-arm64"
 LOG="$WORK/install.log"
-MTGO_URL="http://mtgo.patch.daybreakgames.com/patch/mtg/live/client/MTGO.application"
-WINETRICKS_URL="https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks"
-RELEASES_API="https://api.github.com/repos/metalsharp/MetalSharp-Wine/releases/latest"
+readonly MTGO_URL="https://mtgo.patch.daybreakgames.com/patch/mtg/live/client/MTGO.application"
+# Winetricks 20260125, pinned to the release commit and exact script bytes.
+readonly WINETRICKS_URL="https://raw.githubusercontent.com/Winetricks/winetricks/b76e1ee79ac57d7aceb384f74518fc423265810c/src/winetricks"
+readonly WINETRICKS_SHA=431f82fc74000e6c864409f1d8fb495d696c03928808e3e8acffc45179312a7b
+readonly WINE_URL="https://github.com/metalsharp/MetalSharp-Wine/releases/download/v7.0/MetalSharp-Wine-7.0-arm64.zip"
+readonly WINE_SHA=68f8acce238e09da334edb36301a954996bb1b9edbe2c1c6bc60fdf483df99a0
+# Match both the Apple Developer ID team and the exact v7.0 bundle when reusing it.
+readonly WINE_REQUIREMENT='anchor apple generic and certificate leaf[subject.OU] = "TQK8H7V7RP" and certificate leaf[field.1.2.840.113635.100.6.1.13] exists and identifier "com.metalsharp.wine" and cdhash H"1665aa2ff8f772384df1f4da5086ffb94ba62cf7"'
 
 NET40_NAME=dotNetFx40_Full_x86_x64.exe
 NET40_URL=https://download.microsoft.com/download/9/5/A/95A9616B-7A37-4AF6-BC36-D6EA96C8DAAE/dotNetFx40_Full_x86_x64.exe
@@ -37,6 +42,25 @@ step() { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
 warn() { printf '\033[1;33m%s\033[0m\n' "$*"; }
 die()  { printf '\n\033[1;31mERROR: %s\033[0m\nFull log: %s\n' "$*" "$LOG" >&2; exit 1; }
 trap 'die "failed at line $LINENO (exit $?)"' ERR
+
+download_https() {
+  /usr/bin/curl -q --proto '=https' --proto-redir '=https' --fail --location --show-error "$@"
+}
+
+verify_sha256() {
+  local digest
+  digest="$(/usr/bin/shasum -a 256 "$1")" || die "Could not hash $1"
+  [[ "${digest%% *}" == "$2" ]] || die "SHA-256 mismatch: $1"
+}
+
+verify_wine_app() {
+  local app="$1"
+  [[ -d "$app" && ! -L "$app" ]] || die "Expected a MetalSharp-Wine app bundle: $app"
+  /usr/bin/codesign --verify --deep --strict "$app" || die "MetalSharp-Wine signature verification failed: $app"
+  /usr/bin/codesign --verify --strict -R="$WINE_REQUIREMENT" "$app" \
+    || die "MetalSharp-Wine is not the approved release: $app. Move it aside and re-run setup."
+  /usr/bin/syspolicy_check distribution "$app" || die "MetalSharp-Wine failed macOS distribution checks: $app"
+}
 
 # ------------------------------------------------------------------ 1. System checks
 step "Checking your Mac"
@@ -63,30 +87,29 @@ command -v 7zz >/dev/null 2>&1 || command -v 7z >/dev/null 2>&1 || brew install 
 SZ="$(command -v 7zz || command -v 7z)"
 
 # ------------------------------------------------------------------ 2. MetalSharp-Wine
+STAGING="$(/usr/bin/mktemp -d "$APPDIR/.mtgo-install.XXXXXXXX")"
+trap '/bin/rm -rf -- "$STAGING"' EXIT
 step "Installing MetalSharp-Wine (native arm64 Wine + FEX)"
 WINE_APP="$APPDIR/MetalSharp-Wine.app"
-if [[ ! -d "$WINE_APP" ]]; then
-  json="$(curl -fsSL "$RELEASES_API")" || die "Could not reach the GitHub releases API."
-  urls="$(printf '%s' "$json" | grep -Eo '"browser_download_url": *"[^"]+"' | sed -E 's/.*"(https[^"]+)"$/\1/')"
-  url="$(printf '%s\n' "$urls" | grep -E 'MetalSharp-Wine-[^/]*-arm64\.zip$' | head -n1 || true)"
-  [[ -n "$url" ]] || { printf 'Assets found:\n%s\n' "$urls"; die "No signed MetalSharp-Wine .zip in the latest release."; }
-  echo "Downloading $url"
-  rm -rf "$WORK/wine-extract"; mkdir -p "$WORK/wine-extract"
-  curl -fL --progress-bar -o "$WORK/metalsharp-wine.zip" "$url"
-  ditto -x -k "$WORK/metalsharp-wine.zip" "$WORK/wine-extract"   # keeps signature + entitlements
-  src="$(find "$WORK/wine-extract" -maxdepth 3 -name '*.app' -type d | head -n1)"
-  [[ -n "$src" ]] || die "No .app found inside the MetalSharp-Wine zip."
-  mv "$src" "$WINE_APP"
-  rm -rf "$WORK/wine-extract" "$WORK/metalsharp-wine.zip"
+if [[ -e "$WINE_APP" || -L "$WINE_APP" ]]; then
+  verify_wine_app "$WINE_APP"
+else
+  echo "Downloading $WINE_URL"
+  archive="$STAGING/metalsharp-wine.zip"
+  download_https --progress-bar -o "$archive" "$WINE_URL"
+  verify_sha256 "$archive" "$WINE_SHA"
+  /usr/bin/ditto -x -k "$archive" "$STAGING/wine"
+  /bin/rm -f "$archive"
+  staged_app="$STAGING/wine/MetalSharp-Wine.app"
+  verify_wine_app "$staged_app"
+  /bin/mv -n "$staged_app" "$APPDIR/"
+  [[ ! -e "$staged_app" ]] || die "MetalSharp-Wine destination appeared during setup. Run the installer again."
 fi
-codesign --verify --deep --strict "$WINE_APP" || die "Code signature check failed. Delete $WINE_APP and re-run."
-echo "Signature OK."
+echo "MetalSharp-Wine passed publisher and Gatekeeper verification."
 
 WINE="$WINE_APP/Contents/MacOS/wine"
-[[ -x "$WINE" ]] || WINE="$(find "$WINE_APP" -type f -name wine -perm -u+x | head -n1)"
 [[ -x "$WINE" ]] || die "Couldn't find the wine binary inside $WINE_APP"
-WINESERVER="$(dirname "$WINE")/wineserver"
-[[ -x "$WINESERVER" ]] || WINESERVER="$(find "$WINE_APP" -type f -name wineserver -perm -u+x | head -n1)"
+WINESERVER="$WINE_APP/Contents/MacOS/wineserver"
 [[ -x "$WINESERVER" ]] || die "Couldn't find wineserver inside $WINE_APP"
 archs="$(lipo -archs "$WINE" 2>/dev/null || file -b "$WINE")"
 [[ "$archs" == *x86_64* && "$archs" != *arm64* ]] && die "This wine binary is Intel-only (would need Rosetta)."
@@ -106,15 +129,19 @@ else
   echo "Already exists."
 fi
 
-curl -fsSL -o "$WORK/winetricks" "$WINETRICKS_URL"
-chmod +x "$WORK/winetricks"
+WINETRICKS="$WORK/winetricks"
+download_https --silent -o "$STAGING/winetricks" "$WINETRICKS_URL"
+verify_sha256 "$STAGING/winetricks" "$WINETRICKS_SHA"
+[[ ! -d "$WINETRICKS" || -L "$WINETRICKS" ]] || die "Winetricks destination is a directory: $WINETRICKS"
+/bin/chmod u+x "$STAGING/winetricks"
+/bin/mv -fh "$STAGING/winetricks" "$WINETRICKS"
 
 step "Installing core fonts"
-"$WORK/winetricks" -q corefonts || warn "corefonts failed; Wine's metric-compatible fonts will be used instead."
+"$WINETRICKS" -q corefonts || warn "corefonts failed; Wine's metric-compatible fonts will be used instead."
 "$WINESERVER" -w
 
 step "Installing .NET Framework 4.8 (slow under translation: 15-45 minutes)"
-"$WORK/winetricks" -q dotnet48 || die ".NET Framework 4.8 failed to install."
+"$WINETRICKS" -q dotnet48 || die ".NET Framework 4.8 failed to install."
 "$WINESERVER" -w
 
 # ------------------------------------------------------------------ 4. Repair .NET system DLLs
@@ -127,9 +154,9 @@ get_installer() { # name url sha256 -> path
   f="$(find "$HOME/Library/Caches/winetricks" "$HOME/.cache/winetricks" -name "$1" 2>/dev/null | head -n1)"
   if [[ -z "$f" ]]; then
     f="$WORK/dotnet/$1"; mkdir -p "$WORK/dotnet"
-    [[ -f "$f" ]] || curl -fL --progress-bar -o "$f" "$2" || die "download failed: $2"
+    [[ -f "$f" ]] || download_https --progress-bar -o "$f" "$2" || die "download failed: $2"
   fi
-  [[ "$(shasum -a 256 "$f" | cut -d' ' -f1)" == "$3" ]] || die "checksum mismatch: $f"
+  verify_sha256 "$f" "$3"
   echo "$f"
 }
 NET40="$(get_installer "$NET40_NAME" "$NET40_URL" "$NET40_SHA")"
@@ -179,7 +206,7 @@ reg 'HKCU\Software\Microsoft\Avalon.Graphics' /v DisableHWAcceleration /t REG_DW
 reg 'HKCU\Software\Wine\Mac Driver' /v RetinaMode /t REG_SZ /d n                # Retina makes the window vanish more often
 reg 'HKCU\Control Panel\Desktop' /v LogPixels /t REG_DWORD /d 96
 reg 'HKLM\System\CurrentControlSet\Hardware Profiles\Current\Software\Fonts' /v LogPixels /t REG_DWORD /d 96
-"$WORK/winetricks" -q sound=disabled win10
+"$WINETRICKS" -q sound=disabled win10
 "$WINESERVER" -w
 echo "Done."
 
@@ -203,7 +230,7 @@ find "\$WINEPREFIX/drive_c/users" -path '*Apps/2.0*' -name 'MTGO.exe.config' 2>/
   sed -i '' -E 's/(key="(DisableAutomationPeer|PurgeAutomationEvents|DisableStylusInput|DisableTabletDevices)"[[:space:]]+value=)"false"/\1"true"/' "\$cfg" || true
 done
 # Launch through .NET's ClickOnce handler: installs or updates MTGO, then starts it.
-exec "\$WINE" rundll32.exe dfshim.dll,ShOpenVerbApplication $MTGO_URL
+exec "\$WINE" rundll32.exe dfshim.dll,ShOpenVerbApplication "$MTGO_URL"
 EOF
 chmod +x "$WORK/launch.sh"
 

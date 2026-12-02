@@ -1,0 +1,3368 @@
+{
+  "sha": "7b78ed7f57a4b33e12fe8ac52450b20fcf1d41c6",
+  "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/7b78ed7f57a4b33e12fe8ac52450b20fcf1d41c6",
+  "tree": [
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0f9ad8fce8e1c6215c4623b88b1736ef66b0a7d4",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/0f9ad8fce8e1c6215c4623b88b1736ef66b0a7d4"
+    },
+    {
+      "path": ".github/CODEOWNERS",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1dcceb8621f1a4a46a70cf4cb317ca26b65c5f9",
+      "size": 11,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d1dcceb8621f1a4a46a70cf4cb317ca26b65c5f9"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8dd1dc13ac9a65861f884d2d2465cd01ef02f6d",
+      "size": 772,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e8dd1dc13ac9a65861f884d2d2465cd01ef02f6d"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "842e945b36a7c0852dd1ac624ddd99301e6be0ab",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/842e945b36a7c0852dd1ac624ddd99301e6be0ab"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0323697ed59a29b527eacc8eb3c66dd7d35e85f",
+      "size": 1383,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f0323697ed59a29b527eacc8eb3c66dd7d35e85f"
+    },
+    {
+      "path": ".github/workflows/notarize.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c03d7acfbd968fc70dabe4eee12afdbb31dfe67a",
+      "size": 2968,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c03d7acfbd968fc70dabe4eee12afdbb31dfe67a"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59fb01d94e841cb38c80bd9f8d3e8be219cc289e",
+      "size": 247,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/59fb01d94e841cb38c80bd9f8d3e8be219cc289e"
+    },
+    {
+      "path": ".gitmodules",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a20a0abad29057ff63e769b3f7790ba55bb84b98",
+      "size": 1190,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a20a0abad29057ff63e769b3f7790ba55bb84b98"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4409d78b60dff3f994d1f053b9cc451ec5caee94",
+      "size": 5633,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4409d78b60dff3f994d1f053b9cc451ec5caee94"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40e2a24106abe92dfe5ae7e57b3d5f6670fdb958",
+      "size": 3426,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/40e2a24106abe92dfe5ae7e57b3d5f6670fdb958"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "size": 34523,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9278e8d0eba4e7c2bd24f1948715a77b29878a09",
+      "size": 3784,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9278e8d0eba4e7c2bd24f1948715a77b29878a09"
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b942ac242a6739246f873856682c4bab72bbe63e",
+      "size": 2565,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b942ac242a6739246f873856682c4bab72bbe63e"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "40877ff2e30146e7d6aff5e7e59be70a0a319369",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/40877ff2e30146e7d6aff5e7e59be70a0a319369"
+    },
+    {
+      "path": "docs/BUILDING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eccf20749b6c52f0f1a13b31bbd5bca330bd071a",
+      "size": 5030,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/eccf20749b6c52f0f1a13b31bbd5bca330bd071a"
+    },
+    {
+      "path": "docs/CHANGES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d71b32b2167ca7e92797bafec4cebba6342d341",
+      "size": 4740,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6d71b32b2167ca7e92797bafec4cebba6342d341"
+    },
+    {
+      "path": "docs/FEATURES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe22e15629a962a2edfc5892f36611b4d15fdd27",
+      "size": 9079,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/fe22e15629a962a2edfc5892f36611b4d15fdd27"
+    },
+    {
+      "path": "docs/LICENSES.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef0f968a984883e5d34f595a4f9afab4cc15e4a6",
+      "size": 836,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ef0f968a984883e5d34f595a4f9afab4cc15e4a6"
+    },
+    {
+      "path": "docs/METAL-SHADER-CONVERTER-PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a75d21b91c9a231c3be60c94cc0ae5d3a59a8b37",
+      "size": 8965,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a75d21b91c9a231c3be60c94cc0ae5d3a59a8b37"
+    },
+    {
+      "path": "docs/MSC-BRIDGE-CONTRACT.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "331f926457484d1f597addfef4b351ebd955752e",
+      "size": 15762,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/331f926457484d1f597addfef4b351ebd955752e"
+    },
+    {
+      "path": "docs/PERFORMANCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "def7e18ed44b75d9347698a13b51c741c1d24bd0",
+      "size": 2271,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/def7e18ed44b75d9347698a13b51c741c1d24bd0"
+    },
+    {
+      "path": "docs/PROVENANCE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3db094259395eb9fe92e0f4ce8c1e1071015cbfa",
+      "size": 14569,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3db094259395eb9fe92e0f4ce8c1e1071015cbfa"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c832a46db80e96b68a2d289ea1f040b5e1cc7836",
+      "size": 20575,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c832a46db80e96b68a2d289ea1f040b5e1cc7836"
+    },
+    {
+      "path": "docs/TESTING-notes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30742146b04322393721d5d60afaf87f4f6f7234",
+      "size": 4252,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/30742146b04322393721d5d60afaf87f4f6f7234"
+    },
+    {
+      "path": "docs/TESTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebea23839ab0074b528bc2349df8a47e493191c8",
+      "size": 11418,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ebea23839ab0074b528bc2349df8a47e493191c8"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09af857ea9da9f92f5ef592f951a0d333c78e0f0",
+      "size": 2781,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/09af857ea9da9f92f5ef592f951a0d333c78e0f0"
+    },
+    {
+      "path": "docs/WINEFORGE-PORT-PLAN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74f846e8d3dae4c93978e4712f4091a4dae3116d",
+      "size": 9509,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/74f846e8d3dae4c93978e4712f4091a4dae3116d"
+    },
+    {
+      "path": "docs/X86_64.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0ef904c7002d2e90437859bdaa6afa37f705b8a",
+      "size": 6687,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e0ef904c7002d2e90437859bdaa6afa37f705b8a"
+    },
+    {
+      "path": "patches",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b52ce818244030e2f3aac0ab66584f3532cec37a",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/b52ce818244030e2f3aac0ab66584f3532cec37a"
+    },
+    {
+      "path": "patches/fex",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "31b67682d2b1e56ad1d12ba63dae7dcbfea82b98",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/31b67682d2b1e56ad1d12ba63dae7dcbfea82b98"
+    },
+    {
+      "path": "patches/fex/0001-Windows-Rebase-constant-loads-from-a-relocated-KUSER.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64b6a6cb31dccf2d889df00893492948d52ff235",
+      "size": 3308,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/64b6a6cb31dccf2d889df00893492948d52ff235"
+    },
+    {
+      "path": "patches/fex/0002-FEXCore-Report-JIT-code-writes-with-FlushInstruction.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30b4d3af916fd9d13c2b82b9b316cdb2e556927e",
+      "size": 6110,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/30b4d3af916fd9d13c2b82b9b316cdb2e556927e"
+    },
+    {
+      "path": "patches/fex/0003-OpcodeDispatcher-Don-t-update-RSP-before-a-faulting-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c4f1c0a882075ed09423d541df27020e08a8387",
+      "size": 2430,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8c4f1c0a882075ed09423d541df27020e08a8387"
+    },
+    {
+      "path": "patches/fex/0004-Fix-DF-and-AF-in-ARM64EC-exception-contexts.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "553911d3adf2c471636c25deff4f6899a24a262d",
+      "size": 3706,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/553911d3adf2c471636c25deff4f6899a24a262d"
+    },
+    {
+      "path": "patches/fex/0005-Windows-Ignore-termination-of-threads-belonging-to-o.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6336b618ee52844edb9403e419118d7db69234d6",
+      "size": 2113,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6336b618ee52844edb9403e419118d7db69234d6"
+    },
+    {
+      "path": "patches/fex/0006-FEXCore-Preserve-all-x87-exception-flags-in-the-stat.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0102cd128950c8ddd1281b2751740483b9565bf",
+      "size": 6263,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b0102cd128950c8ddd1281b2751740483b9565bf"
+    },
+    {
+      "path": "patches/fex/0007-Windows-WOW64-Map-ROSETTA_X87_PATH-to-reduced-precis.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9e9c2aaf8fdfc51b406d11f0b07c47a1e57cea3",
+      "size": 1565,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f9e9c2aaf8fdfc51b406d11f0b07c47a1e57cea3"
+    },
+    {
+      "path": "patches/fex/0008-Windows-UnixLib-build-on-macOS-prctl-requests-report.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bad07cf2d07958ba824c618b662ab7b421409811",
+      "size": 1580,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bad07cf2d07958ba824c618b662ab7b421409811"
+    },
+    {
+      "path": "patches/fex/0009-FEXCore-Set-the-AFP-bits-lazily-only-for-blocks-that.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ff7a3143481c76c35ef59916786c59615184c4e",
+      "size": 10710,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7ff7a3143481c76c35ef59916786c59615184c4e"
+    },
+    {
+      "path": "patches/fex/0010-FEXCore-Invalidate-Windows-call-ret-stacks-without-d.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "087fa99178f35bc26dbb4e2dbbe655629c6faa9a",
+      "size": 5638,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/087fa99178f35bc26dbb4e2dbbe655629c6faa9a"
+    },
+    {
+      "path": "patches/fex/0011-FEXCore-Skip-the-suspend-check-at-call-return-target.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bc986fe3b5806ff33196856bf2f181347573e6a",
+      "size": 3492,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1bc986fe3b5806ff33196856bf2f181347573e6a"
+    },
+    {
+      "path": "patches/fex/0012-FEXCore-Check-the-L1-cache-in-the-dispatcher.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a16249dd8ac8c325a851ce703160f4ca84e733b",
+      "size": 2120,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5a16249dd8ac8c325a851ce703160f4ca84e733b"
+    },
+    {
+      "path": "patches/fex/0013-FEXCore-Set-the-AFP-bits-again-after-a-fallback-call.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02941fef93968b337c8e9cb6709afd9195a70279",
+      "size": 2983,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/02941fef93968b337c8e9cb6709afd9195a70279"
+    },
+    {
+      "path": "patches/fex/0014-OpcodeDispatcher-Compute-32-bit-LEA-in-64-bit-mode-w.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b3b391b722c931ef96c802e61e0fde43cba3b10",
+      "size": 1786,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0b3b391b722c931ef96c802e61e0fde43cba3b10"
+    },
+    {
+      "path": "patches/fex/0015-FEXCore-Sign-extending-loads-for-MOVSX-MOVSXD-from-m.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4620b13c9bcfa06da5ef1025fd09070399a949f1",
+      "size": 6326,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4620b13c9bcfa06da5ef1025fd09070399a949f1"
+    },
+    {
+      "path": "patches/fex/0016-Dispatcher-Return-through-the-call-ret-stack-after-a.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4bb2110915c2b87956f5f1a49f7f5de14313a59",
+      "size": 2280,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e4bb2110915c2b87956f5f1a49f7f5de14313a59"
+    },
+    {
+      "path": "patches/fex/0017-Windows-Don-t-invalidate-code-for-ranges-that-were-n.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e2cf1d432d656c61febcfa9662e2a9faf92c437",
+      "size": 1770,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6e2cf1d432d656c61febcfa9662e2a9faf92c437"
+    },
+    {
+      "path": "patches/fex/0018-FEXCore-Read-the-counter-directly-for-the-pool-alloc.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22cbc717520f0b94a2c55096c814b0d33dbf3a8e",
+      "size": 2904,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/22cbc717520f0b94a2c55096c814b0d33dbf3a8e"
+    },
+    {
+      "path": "patches/fex/0019-FEXCore-Inline-LoadMemSExt-offsets-against-the-acces.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8709f0cc6422eb6f6a89449d0af37710ebe506e",
+      "size": 3033,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a8709f0cc6422eb6f6a89449d0af37710ebe506e"
+    },
+    {
+      "path": "patches/fex/0020-Windows-Find-Wine-through-MetalSharp-s-always-visibl.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c158d0f3afe768279323af1315adad26465e45f1",
+      "size": 3413,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c158d0f3afe768279323af1315adad26465e45f1"
+    },
+    {
+      "path": "patches/fex/0021-Windows-WOW64-Reduced-precision-x87-by-default.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "205c8eed10e555c6eab9fd759c5ddff033416419",
+      "size": 1957,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/205c8eed10e555c6eab9fd759c5ddff033416419"
+    },
+    {
+      "path": "patches/fex/0022-FEXCore-Decommit-the-call-ret-stack-pages-that-aren-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41c6205448c5eecee2943535d07cf022261719d3",
+      "size": 6286,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/41c6205448c5eecee2943535d07cf022261719d3"
+    },
+    {
+      "path": "patches/fex/0023-FEXCore-Windows-Don-t-keep-code-decoded-before-its-p.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9b58b824c87b69bb71614e33eec8cd580985866",
+      "size": 8825,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a9b58b824c87b69bb71614e33eec8cd580985866"
+    },
+    {
+      "path": "patches/fex/0024-Windows-Report-the-first-non-executable-byte-for-an-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aec80d7724390112da49af6f2649670df48ebbc8",
+      "size": 4885,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/aec80d7724390112da49af6f2649670df48ebbc8"
+    },
+    {
+      "path": "patches/fex/0025-Windows-Check-code-that-another-view-of-its-data-sec.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6052ba7256e74025342ffc545419bb9aa49ca1e6",
+      "size": 11698,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6052ba7256e74025342ffc545419bb9aa49ca1e6"
+    },
+    {
+      "path": "patches/fex/0026-FEXCore-Compile-per-instruction-code-checks-in-linea.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21a0cb56b11db35a194c8ea86eb2caa6e2c79e67",
+      "size": 2341,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/21a0cb56b11db35a194c8ea86eb2caa6e2c79e67"
+    },
+    {
+      "path": "patches/fex/0027-FEXCore-Arm64EC-Support-x86-instruction-breakpoints-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0511ecb69f894cc5ffc2d1b0afa3427adf602a52",
+      "size": 16705,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0511ecb69f894cc5ffc2d1b0afa3427adf602a52"
+    },
+    {
+      "path": "patches/fex/0028-FEXCore-Name-the-TSC-s-frequency-in-CPUID-and-hide-t.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9ae278d694fe2f1463dbec95727ca9712b4399f",
+      "size": 7046,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c9ae278d694fe2f1463dbec95727ca9712b4399f"
+    },
+    {
+      "path": "patches/fex/0029-Windows-Size-the-call-ret-stack-guards-to-the-alloca.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f61d649bd815fef1dd4c69ee0178707cd7601bec",
+      "size": 3993,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f61d649bd815fef1dd4c69ee0178707cd7601bec"
+    },
+    {
+      "path": "patches/fex/0030-Arm64EC-Predicted-balanced-returns-from-x86-code-tha.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74d099088727b25b8de4c1b2438ab200708ebf60",
+      "size": 5547,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/74d099088727b25b8de4c1b2438ab200708ebf60"
+    },
+    {
+      "path": "patches/fex/0031-FEXCore-Match-x86-results-for-flags-left-undefined-b.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0d5fea709984580960de7c05d2f7917b78ba47d",
+      "size": 12726,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f0d5fea709984580960de7c05d2f7917b78ba47d"
+    },
+    {
+      "path": "patches/fex/0032-FEXCore-Return-a-zeroed-hypervisor-CPUID-leaf-when-t.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5af986a6e32661815983d96ee2165e6676f498e2",
+      "size": 2014,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5af986a6e32661815983d96ee2165e6676f498e2"
+    },
+    {
+      "path": "patches/fex/0033-Arm64EC-Preserve-x87-control-and-status-across-excep.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f13def4b1e5159454155089f58212d35800c055c",
+      "size": 2563,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f13def4b1e5159454155089f58212d35800c055c"
+    },
+    {
+      "path": "patches/fex/0034-FEXCore-Poll-the-suspend-doorbell-at-conditional-loo.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9175dde09ebfd9f0b01c8f4de588a3bf6c69b3f1",
+      "size": 1739,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9175dde09ebfd9f0b01c8f4de588a3bf6c69b3f1"
+    },
+    {
+      "path": "patches/fex/0035-WOW64-Freed-memory-is-no-longer-treated-as-DEP-promo.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd63e5b86f882d48f60351799333dfe5e2780556",
+      "size": 2222,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/dd63e5b86f882d48f60351799333dfe5e2780556"
+    },
+    {
+      "path": "patches/fex/LICENSE-FEX-MIT",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdb4f90b34cd30c0e0fd88108481c1fe61f66e57",
+      "size": 1094,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/cdb4f90b34cd30c0e0fd88108481c1fe61f66e57"
+    },
+    {
+      "path": "patches/fex/README",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cdb9006f9ffc43e5e742c20d2cc63f0100886dc",
+      "size": 366,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0cdb9006f9ffc43e5e742c20d2cc63f0100886dc"
+    },
+    {
+      "path": "patches/mullion",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5bfae1931292f7936b25bafbb104c9295fe3b460",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/5bfae1931292f7936b25bafbb104c9295fe3b460"
+    },
+    {
+      "path": "patches/mullion/0001-mullion_dynamic-Compare-staging-sizes-as-uint64_t-i3.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f6d1a7b96837eb8f65593564caf387031559850",
+      "size": 1201,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2f6d1a7b96837eb8f65593564caf387031559850"
+    },
+    {
+      "path": "patches/wine-x86_64",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9f1a39ff6f61e45e7916e60404b2cfe9b1e00d11",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/9f1a39ff6f61e45e7916e60404b2cfe9b1e00d11"
+    },
+    {
+      "path": "patches/wine-x86_64/0001-MetalSharp-runtime-as-shipped-bundles-release-2026-1.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81e649df5923e6ef977dc2043a7f93ca382c8b4a",
+      "size": 285037,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/81e649df5923e6ef977dc2043a7f93ca382c8b4a"
+    },
+    {
+      "path": "patches/wine-x86_64/0002-ntdll-switch-GSBASE-to-the-TEB-for-programs-that-use.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "575b312290a867ada09f1baaaf437c09963f3c0f",
+      "size": 5760,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/575b312290a867ada09f1baaaf437c09963f3c0f"
+    },
+    {
+      "path": "patches/wine-x86_64/0003-faudio-fix-heap-corruption-when-voices-are-rerouted.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "444a1ef0efa9240760fab3766fa36717e7505626",
+      "size": 7043,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/444a1ef0efa9240760fab3766fa36717e7505626"
+    },
+    {
+      "path": "patches/wine-x86_64/0004-winemac.drv-release-modifiers-that-went-up-in-anothe.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f09fd37c8eeb618043758ab5d6456ffa6bbc0207",
+      "size": 6925,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f09fd37c8eeb618043758ab5d6456ffa6bbc0207"
+    },
+    {
+      "path": "patches/wine-x86_64/0005-winemac.drv-Run-OnMainThread-blocks-directly-when-al.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8469043771ba88dde96bfe968cd5c9d38e4cda3",
+      "size": 1285,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a8469043771ba88dde96bfe968cd5c9d38e4cda3"
+    },
+    {
+      "path": "patches/wine-x86_64/0006-msync-Fixes-for-arm64-macOS-and-long-running-servers.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12539d54cb23fa222799ce4c28249833914b053b",
+      "size": 10706,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/12539d54cb23fa222799ce4c28249833914b053b"
+    },
+    {
+      "path": "patches/wine-x86_64/0007-server-Initialize-the-thread-s-msync-wait-slot.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f09bfed0063c68ef6a377efd230a0e335c50ad4",
+      "size": 863,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2f09bfed0063c68ef6a377efd230a0e335c50ad4"
+    },
+    {
+      "path": "patches/wine-x86_64/0008-server-Don-t-walk-the-msync-mutex-list-while-waking-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de6a436a80f289d26e6936b60d18c3324c218bbc",
+      "size": 2528,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/de6a436a80f289d26e6936b60d18c3324c218bbc"
+    },
+    {
+      "path": "patches/wine-x86_64/0009-ntdll-msync-absolute-timeouts-single-handle-multiple.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a54b6488e3e74625a63c0336910dce60e50e9726",
+      "size": 12202,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a54b6488e3e74625a63c0336910dce60e50e9726"
+    },
+    {
+      "path": "patches/wine-x86_64/0010-winemac-coalesce-pending-raw-GCMouse-mouse-moves-lik.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "929ef918f656b66e717a1e309e2112ccd100ba97",
+      "size": 1579,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/929ef918f656b66e717a1e309e2112ccd100ba97"
+    },
+    {
+      "path": "patches/wine-x86_64/0011-winemac.drv-Copy-the-app-icon-entries-before-convert.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d67f6cd7b788924ceff318a16085b54cc2298bfc",
+      "size": 2453,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d67f6cd7b788924ceff318a16085b54cc2298bfc"
+    },
+    {
+      "path": "patches/wine-x86_64/0012-winevulkan-Convert-VkPhysicalDeviceLayeredApiVulkanP.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c1b479766bf11e466249c3cb254556fdb4f6fde",
+      "size": 5671,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6c1b479766bf11e466249c3cb254556fdb4f6fde"
+    },
+    {
+      "path": "patches/wine-x86_64/0013-ntdll-a-lock-NtLockFile-takes-at-once-completes-thro.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8cd95c74f5bec712f381280eaf8f5fdad9d5950",
+      "size": 2253,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d8cd95c74f5bec712f381280eaf8f5fdad9d5950"
+    },
+    {
+      "path": "patches/wine-x86_64/0014-ntdll-a-program-s-folder-s-.metalsharp-launch.env-se.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05e740ef8919265f4b1917a7f677b667fbfdbc50",
+      "size": 6226,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/05e740ef8919265f4b1917a7f677b667fbfdbc50"
+    },
+    {
+      "path": "patches/wine-x86_64/0015-kernelbase-.metalsharp-launch-exe-and-launch-args-us.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57b9d9abb062fbfdc52fd6736c42f1f9e679f744",
+      "size": 6963,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/57b9d9abb062fbfdc52fd6736c42f1f9e679f744"
+    },
+    {
+      "path": "patches/wine-x86_64/0016-server-on-macOS-write_process_memory-also-writes-pag.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f59f9277bab61d0ba08db4544a61e2fbdf6ca21",
+      "size": 4039,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6f59f9277bab61d0ba08db4544a61e2fbdf6ca21"
+    },
+    {
+      "path": "patches/wine-x86_64/0017-ntdll-QueryWorkingSetEx-reads-residency-with-mincore.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "942f6b9a33dd3626debfe3bede0dd612ff2fa8e0",
+      "size": 1810,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/942f6b9a33dd3626debfe3bede0dd612ff2fa8e0"
+    },
+    {
+      "path": "patches/wine-x86_64/0018-ntdll-NtRaiseHardError-logs-the-message-it-was-asked.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8127dfd210153b3d3fdf765b0cdbec1ec719fa9",
+      "size": 1492,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d8127dfd210153b3d3fdf765b0cdbec1ec719fa9"
+    },
+    {
+      "path": "patches/wine-x86_64/0019-ntdll-Resolve-GLOBALROOT-and-GLOBALROOT-in-file-name.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e2a1168513840b9e7e84c377061bb4044ca9b69",
+      "size": 3624,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7e2a1168513840b9e7e84c377061bb4044ca9b69"
+    },
+    {
+      "path": "patches/wine-x86_64/0020-winemac.drv-Keep-the-focus-event-of-a-window-Wine-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "821a08cae8b45d1d26f073f2d7cfb520659b7432",
+      "size": 1743,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/821a08cae8b45d1d26f073f2d7cfb520659b7432"
+    },
+    {
+      "path": "patches/wine-x86_64/0021-win32u-Draw-child-windows-whose-parent-belongs-to-an.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efeba72ef2f2a652ca0791a696d5fd25069e9f3e",
+      "size": 14380,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/efeba72ef2f2a652ca0791a696d5fd25069e9f3e"
+    },
+    {
+      "path": "patches/wine-x86_64/0022-win32u-Don-t-let-a-hung-window-stop-the-painting-of-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55ce1564bada4a2fea79837b1020ad2b54fe80d8",
+      "size": 1979,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/55ce1564bada4a2fea79837b1020ad2b54fe80d8"
+    },
+    {
+      "path": "patches/wine-x86_64/0023-wined3d-Query-the-Vulkan-driver-s-properties.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "665fd3b0605c27910eb1494919ac93b26db4de67",
+      "size": 2274,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/665fd3b0605c27910eb1494919ac93b26db4de67"
+    },
+    {
+      "path": "patches/wine-x86_64/0024-wined3d-Don-t-use-multiple-viewports-on-MoltenVK.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df221c38c6fa0bdccd2bb28bf9fdc24c584a1f55",
+      "size": 1484,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/df221c38c6fa0bdccd2bb28bf9fdc24c584a1f55"
+    },
+    {
+      "path": "patches/wine-x86_64/0025-wined3d-Trim-the-render-area-of-draws-without-attach.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ed0d028ddeccb11c75fce597f2432d39271f9e2",
+      "size": 5871,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3ed0d028ddeccb11c75fce597f2432d39271f9e2"
+    },
+    {
+      "path": "patches/wine-x86_64/0026-wined3d-Create-MoltenVK-swapchains-with-three-images.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0de5d7ccd4bf95be1f98df38415960627b3268b2",
+      "size": 1420,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0de5d7ccd4bf95be1f98df38415960627b3268b2"
+    },
+    {
+      "path": "patches/wine-x86_64/0027-wined3d-Resize-a-swapchain-to-at-least-1x1.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31617e23de6da32c6868c62835a9bbd588f7d3ff",
+      "size": 1255,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/31617e23de6da32c6868c62835a9bbd588f7d3ff"
+    },
+    {
+      "path": "patches/wine-x86_64/0028-wined3d-Don-t-check-GL_RGB_422_APPLE-cube-maps-as-re.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24c4ea981ccc2b14be4276b6be3662083a25ac3b",
+      "size": 1732,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/24c4ea981ccc2b14be4276b6be3662083a25ac3b"
+    },
+    {
+      "path": "patches/wine-x86_64/0029-winemac.drv-Bring-Wine-to-the-front-when-it-shows-a-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "892b53824f5f62d1a26dd21afa24035ffe791167",
+      "size": 2719,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/892b53824f5f62d1a26dd21afa24035ffe791167"
+    },
+    {
+      "path": "patches/wine-x86_64/0030-wined3d-Run-the-Vulkan-renderer-at-feature-level-10-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39fad98247fc3665bc2c00c4048038aeb4835cb1",
+      "size": 5930,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/39fad98247fc3665bc2c00c4048038aeb4835cb1"
+    },
+    {
+      "path": "patches/wine-x86_64/0031-win32u-Vulkan-initialization-survives-the-display-dr.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "029e0b90bd086177b4bc7d4fc5f1740a9976cf47",
+      "size": 5030,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/029e0b90bd086177b4bc7d4fc5f1740a9976cf47"
+    },
+    {
+      "path": "patches/wine-x86_64/0032-win32u-Scale-a-MetalFX-game-s-Vulkan-surface-as-its-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7df131a9363f6a3aedb5a0b68421f1834c140abf",
+      "size": 2182,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7df131a9363f6a3aedb5a0b68421f1834c140abf"
+    },
+    {
+      "path": "patches/wine-x86_64/0033-wined3d-Run-Crusader-Kings-II-without-the-command-st.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29870d4bf53d472f5a4e4100cb0be2c9df0b0d95",
+      "size": 1421,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/29870d4bf53d472f5a4e4100cb0be2c9df0b0d95"
+    },
+    {
+      "path": "patches/wine-x86_64/0034-win32u-winemac.drv-Keep-the-cursor-in-a-game-s-fulls.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77309143aa5b31e1cf59e065dd8e4939de2dc396",
+      "size": 11158,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/77309143aa5b31e1cf59e065dd8e4939de2dc396"
+    },
+    {
+      "path": "patches/wine-x86_64/0035-Revert-win32u-Draw-child-windows-whose-parent-belong.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4d4948c8e8d1a4f7579b5606b636be6a1dea32f",
+      "size": 13740,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e4d4948c8e8d1a4f7579b5606b636be6a1dea32f"
+    },
+    {
+      "path": "patches/wine-x86_64/0036-ntdll-Fit-a-game-s-saved-resolution-to-the-main-disp.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2776e7184145be6da6350d348db68e275658e13b",
+      "size": 24106,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2776e7184145be6da6350d348db68e275658e13b"
+    },
+    {
+      "path": "patches/wine-x86_64/0037-ntdll-kernelbase-HideWineExports-hides-Wine-s-export.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20aedaaab58ebce519ce9ab278d07d268fc4df9e",
+      "size": 10239,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/20aedaaab58ebce519ce9ab278d07d268fc4df9e"
+    },
+    {
+      "path": "patches/wine-x86_64/0038-ntdll-win32u-Show-a-MetalFX-game-the-main-display-di.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "910ca98a5a1a99e0e66f2b206423c41b91acde1a",
+      "size": 22304,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/910ca98a5a1a99e0e66f2b206423c41b91acde1a"
+    },
+    {
+      "path": "patches/wine-x86_64/0039-ntdll-win32u-winemac.conf-names-the-GPU-a-game-sees-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a621ceeb9c3a9f64087d439e678c00a552444a7",
+      "size": 19161,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3a621ceeb9c3a9f64087d439e678c00a552444a7"
+    },
+    {
+      "path": "patches/wine-x86_64/0040-ntdll-HideWineExports-by-default-for-The-Witcher-3-a.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57b6ef97913025bf7334c6f09190ed5b1b57ff1c",
+      "size": 4152,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/57b6ef97913025bf7334c6f09190ed5b1b57ff1c"
+    },
+    {
+      "path": "patches/wine-x86_64/0041-ntdll-Set-up-every-game-that-comes-with-DLSS-for-DLS.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4cef235e662a4c8cd1eb741cfc4279df965085d",
+      "size": 17045,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e4cef235e662a4c8cd1eb741cfc4279df965085d"
+    },
+    {
+      "path": "patches/wine-x86_64/0042-ntdll-Fit-The-Witcher-3-s-saved-resolution-to-the-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f678a4ba541fb96317fd0f9771a159870d79c4fa",
+      "size": 8539,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f678a4ba541fb96317fd0f9771a159870d79c4fa"
+    },
+    {
+      "path": "patches/wine-x86_64/0043-winemac-add-GCMouse-raw-input-support.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d695bdefe71135d01dfaa774ddf1c7b91812fc7",
+      "size": 12694,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8d695bdefe71135d01dfaa774ddf1c7b91812fc7"
+    },
+    {
+      "path": "patches/wine-x86_64/0044-winemac-manage-native-fullscreen-and-refresh-it-on-a.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "543adf354de826ec64b470d3916b6e586d5e9f8d",
+      "size": 36765,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/543adf354de826ec64b470d3916b6e586d5e9f8d"
+    },
+    {
+      "path": "patches/wine-x86_64/0045-kernelbase-ntdll-Keep-Chromium-s-GPU-thread-in-the-b.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa2bf5ba5cc98dec7732cb0c656a9eb9efa0e14c",
+      "size": 5713,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/aa2bf5ba5cc98dec7732cb0c656a9eb9efa0e14c"
+    },
+    {
+      "path": "patches/wine-x86_64/0046-ntdll-server-send-directly-when-a-socket-send-needs-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcd1f4eb60b6a3cfe713c075db38139f65072f8b",
+      "size": 6968,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/fcd1f4eb60b6a3cfe713c075db38139f65072f8b"
+    },
+    {
+      "path": "patches/wine-x86_64/0047-ntdll-optional-QoS-classes-for-Windows-threads-on-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "526beba988fe493be7fc6edbb4a0d86c345c9f7e",
+      "size": 5001,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/526beba988fe493be7fc6edbb4a0d86c345c9f7e"
+    },
+    {
+      "path": "patches/wine-x86_64/0048-winemac.drv-List-display-modes-without-kDisplayModeS.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fda21d3196b6c9446838137420593699f301c5f5",
+      "size": 2117,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/fda21d3196b6c9446838137420593699f301c5f5"
+    },
+    {
+      "path": "patches/wine-x86_64/0049-winemac.drv-Decode-BC7-2D-array-textures-to-RGBA8-fo.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34b5bd31d184a1214e2385585a07eef2983952b6",
+      "size": 80290,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/34b5bd31d184a1214e2385585a07eef2983952b6"
+    },
+    {
+      "path": "patches/wine-x86_64/0050-winemac.drv-Keep-ELDEN-RING-out-of-native-macOS-full.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9a21783edb4e842b0d38f2103c600911fd4d2a4",
+      "size": 3220,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b9a21783edb4e842b0d38f2103c600911fd4d2a4"
+    },
+    {
+      "path": "patches/wine-x86_64/0051-ntdll-Load-Mullion-s-d3d12-and-d3d12core-for-64-bit-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04897d0e63cba0dab49779ab3accd597a65e439d",
+      "size": 5167,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/04897d0e63cba0dab49779ab3accd597a65e439d"
+    },
+    {
+      "path": "patches/wine-x86_64/0052-win32u-Create-HKLM-Software-Wine-as-a-lasting-key-be.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40801fbd3abe3a2065336a0471201668a0874206",
+      "size": 2957,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/40801fbd3abe3a2065336a0471201668a0874206"
+    },
+    {
+      "path": "patches/wine-x86_64/0053-ntdll-wow64-Run-in-a-prefix-shared-with-MetalSharp-W.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd463e04a2416c8d86f68d60c18cb15190a18178",
+      "size": 3817,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/dd463e04a2416c8d86f68d60c18cb15190a18178"
+    },
+    {
+      "path": "patches/wine-x86_64/0054-winemac.drv-Show-MetalSharp-Wine-s-icon-in-the-Dock-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6685bffe751c37efef63df41d299566418b35cc8",
+      "size": 2444,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6685bffe751c37efef63df41d299566418b35cc8"
+    },
+    {
+      "path": "patches/wine-x86_64/0055-winevulkan-Zero-conversion-context-allocations.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4981e08bb9d9deb6a67ddf5872c0f287a463a70",
+      "size": 1885,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b4981e08bb9d9deb6a67ddf5872c0f287a463a70"
+    },
+    {
+      "path": "patches/wine-x86_64/0056-win32u-Keep-the-application-s-chain-when-adding-swap.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b21134179d2a75a903c7006e37e82c8bdfa2e0a",
+      "size": 1032,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1b21134179d2a75a903c7006e37e82c8bdfa2e0a"
+    },
+    {
+      "path": "patches/wine-x86_64/0057-win32u-Report-hardware-accelerated-GPU-scheduling-in.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49c650a5a43221ea8a07ae9abb53ab0cb02d7933",
+      "size": 2054,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/49c650a5a43221ea8a07ae9abb53ab0cb02d7933"
+    },
+    {
+      "path": "patches/wine-x86_64/0058-ntdll-Trace-the-programs-of-a-folder-with-.metalshar.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58c1c4e3da43cbe56248e42c71e5e6b322dbab7b",
+      "size": 7044,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/58c1c4e3da43cbe56248e42c71e5e6b322dbab7b"
+    },
+    {
+      "path": "patches/wine-x86_64/0059-ntdll-MetalSharp-Wine-s-graphics-lanes-on-x86_64-VKD.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc1161b97bad47365115f13214a3501332578401",
+      "size": 27332,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bc1161b97bad47365115f13214a3501332578401"
+    },
+    {
+      "path": "patches/wine-x86_64/0060-kernelbase-ntdll-Chromium-browsers-draw-in-software-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef05dbd66fce6403ed8378ea612ade505c5c22a7",
+      "size": 14675,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ef05dbd66fce6403ed8378ea612ade505c5c22a7"
+    },
+    {
+      "path": "patches/wine-x86_64/0061-win32u-winemac.drv-a-child-window-in-another-process.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eff4c61fc7aae0f42502ed2200497e0e1cb1eb90",
+      "size": 24435,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/eff4c61fc7aae0f42502ed2200497e0e1cb1eb90"
+    },
+    {
+      "path": "patches/wine-x86_64/0062-mscoree-a-program-s-AppDefaults-Mono-key-adds-folder.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49eef6a7da3361e221b31d45222fdcffcace0a67",
+      "size": 6923,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/49eef6a7da3361e221b31d45222fdcffcace0a67"
+    },
+    {
+      "path": "patches/wine-x86_64/0063-mscoree-appwiz.cpl-Wine-Mono-11.3.99.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "637db2f24701aacd43e72da5131892a855906afe",
+      "size": 2260,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/637db2f24701aacd43e72da5131892a855906afe"
+    },
+    {
+      "path": "patches/wine",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "21abe94d71ea929081d1d2b3d927afd937237217",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/21abe94d71ea929081d1d2b3d927afd937237217"
+    },
+    {
+      "path": "patches/wine/0001-configure-Support-native-aarch64-macOS-keep-4G-PAGEZ.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a87aba82f3a6f9a98a5b661b9f98d67d4d62d73",
+      "size": 3338,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4a87aba82f3a6f9a98a5b661b9f98d67d4d62d73"
+    },
+    {
+      "path": "patches/wine/0002-winegcc-Always-pass-section-alignment-for-ARM64EC-li.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac1d1dfabdff177a1fbc400a9a7306e81884e18a",
+      "size": 1717,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ac1d1dfabdff177a1fbc400a9a7306e81884e18a"
+    },
+    {
+      "path": "patches/wine/0003-ntdll-Run-on-arm64-macOS-without-low-4G-remapping-an.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c40cea98b401ba212029ad58431e12dec7cda551",
+      "size": 19057,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c40cea98b401ba212029ad58431e12dec7cda551"
+    },
+    {
+      "path": "patches/wine/0004-ntdll-Synthesize-ARM64-ID-registers-on-macOS-use-FEX.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6720c4932f07cc2a6f22ddbbd36c55ececb2b801",
+      "size": 6650,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6720c4932f07cc2a6f22ddbbd36c55ececb2b801"
+    },
+    {
+      "path": "patches/wine/0005-ntdll-Probe-for-the-low-4G-before-mapping-the-shared.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d783b9b3179f45ec1204e47a81898279fc05d3c1",
+      "size": 1265,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d783b9b3179f45ec1204e47a81898279fc05d3c1"
+    },
+    {
+      "path": "patches/wine/0006-ntdll-Don-t-request-host-execute-permission-for-emul.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d006b72790fff2a084d7295e6548fe5c0619de7",
+      "size": 2401,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6d006b72790fff2a084d7295e6548fe5c0619de7"
+    },
+    {
+      "path": "patches/wine/0007-ntdll-Emulate-stores-into-a-W-X-host-page-from-code-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "137a05164a2c482606394366663337a0cbade35b",
+      "size": 11175,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/137a05164a2c482606394366663337a0cbade35b"
+    },
+    {
+      "path": "patches/wine/0008-ntdll-Emulate-LDAPUR-loads-from-the-canonical-shared.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "935e8f8f903a88c7fa242d70756a90f100c3cf85",
+      "size": 1720,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/935e8f8f903a88c7fa242d70756a90f100c3cf85"
+    },
+    {
+      "path": "patches/wine/0009-dnsapi-Don-t-resolve-a-.local-hostname-through-multi.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87f871cfc29d44c6a3882146969d34ab329e649f",
+      "size": 4354,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/87f871cfc29d44c6a3882146969d34ab329e649f"
+    },
+    {
+      "path": "patches/wine/0010-ntdll-Restore-execute-permission-of-W-X-pages-in-NtF.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7268ecd2712cd258a7b2a7b6bf23a04837058723",
+      "size": 1794,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7268ecd2712cd258a7b2a7b6bf23a04837058723"
+    },
+    {
+      "path": "patches/wine/0011-ntdll-Optionally-exec-the-loader-with-4K-pages-on-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "941923ae30d2c668408a4fd3f251f92b4ceea2a1",
+      "size": 1865,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/941923ae30d2c668408a4fd3f251f92b4ceea2a1"
+    },
+    {
+      "path": "patches/wine/0012-winemac.drv-Run-OnMainThread-blocks-directly-when-al.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "986666f71a851edae2334f1e2fd3c526704797d8",
+      "size": 1291,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/986666f71a851edae2334f1e2fd3c526704797d8"
+    },
+    {
+      "path": "patches/wine/0013-ntdll-Keep-write-protection-of-executable-pages-exac.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39393d7c48cf925f96fdcd391f938a71af5e1742",
+      "size": 10042,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/39393d7c48cf925f96fdcd391f938a71af5e1742"
+    },
+    {
+      "path": "patches/wine/0014-win32u-Enable-portability-enumeration-for-Vulkan-ins.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6360b4526d9b96eee3ef2f1502d14b462557d5f5",
+      "size": 1499,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6360b4526d9b96eee3ef2f1502d14b462557d5f5"
+    },
+    {
+      "path": "patches/wine/0015-ntdll-Don-t-apply-executable-memory-write-exceptions.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24bd4c168549e6e6f36549d7bd02852d52280cac",
+      "size": 1920,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/24bd4c168549e6e6f36549d7bd02852d52280cac"
+    },
+    {
+      "path": "patches/wine/0016-ntdll-Skip-occupied-regions-when-searching-for-free-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb4d527f7e6130cda37d661cecfcbbdbe20e4639",
+      "size": 2200,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/fb4d527f7e6130cda37d661cecfcbbdbe20e4639"
+    },
+    {
+      "path": "patches/wine/0017-ntdll-Carry-EFlags-AF-and-DF-through-ARM64EC-context.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c327bf279652d473fcf9506e54cb1c0c91e5fabe",
+      "size": 1463,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c327bf279652d473fcf9506e54cb1c0c91e5fabe"
+    },
+    {
+      "path": "patches/wine/0018-ntdll-Use-the-low-4G-when-the-process-has-the-cross-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71b9a61217bbb83f68741ddd75c4f517691a9116",
+      "size": 3440,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/71b9a61217bbb83f68741ddd75c4f517691a9116"
+    },
+    {
+      "path": "patches/wine/0019-ntdll-Default-to-4K-pages-when-the-process-has-the-c.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "905272880c89f667bb1af2eacf6447959ed17ba0",
+      "size": 4560,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/905272880c89f667bb1af2eacf6447959ed17ba0"
+    },
+    {
+      "path": "patches/wine/0020-kernelbase-Launcher-compatibility-CEF-arguments-Epic.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2288b137acfe2d53d3e53473f047356831e3a227",
+      "size": 14667,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2288b137acfe2d53d3e53473f047356831e3a227"
+    },
+    {
+      "path": "patches/wine/0021-advapi32-Project-permissive-ACLs-for-Battle.net-mana.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a403a9eb1d613cf96b63c272678a1c396549eb2",
+      "size": 7591,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9a403a9eb1d613cf96b63c272678a1c396549eb2"
+    },
+    {
+      "path": "patches/wine/0022-services-Longer-pipe-timeout-pass-Epic-s-EOS-session.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa5efbe387ca818891bb20895d418ddb23e9c3eb",
+      "size": 6273,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/fa5efbe387ca818891bb20895d418ddb23e9c3eb"
+    },
+    {
+      "path": "patches/wine/0023-shell32-Pre-create-KFDF_PRECREATE-known-folders.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f2aeb9bfdce50ce022d519499002a1e0e639d62",
+      "size": 1127,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2f2aeb9bfdce50ce022d519499002a1e0e639d62"
+    },
+    {
+      "path": "patches/wine/0024-ws2_32-Emulate-the-Epic-EOS-InstallHelper-MainServic.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c3a15b90cc7fa2174d6f95b267b6c1ec1131e24",
+      "size": 35620,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0c3a15b90cc7fa2174d6f95b267b6c1ec1131e24"
+    },
+    {
+      "path": "patches/wine/0025-win32u-Keep-WM_PAINT-fair-for-WS_EX_COMPOSITED-windo.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c11f177173a84e3bbf1f2cdce0d1d48b6a811356",
+      "size": 2715,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c11f177173a84e3bbf1f2cdce0d1d48b6a811356"
+    },
+    {
+      "path": "patches/wine/0026-winegstreamer-Refuse-the-D3D-manager-when-NV12-P010-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9fdc139f824743300b027d3f9015248b3c91432",
+      "size": 3713,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b9fdc139f824743300b027d3f9015248b3c91432"
+    },
+    {
+      "path": "patches/wine/0027-faudio-Fix-heap-corruption-when-voices-are-rerouted.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f43f70c533dbe41fb0d79a681e5e992661bf62d",
+      "size": 5638,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4f43f70c533dbe41fb0d79a681e5e992661bf62d"
+    },
+    {
+      "path": "patches/wine/0028-services-Update-pipe-timeout-comment-for-FEX.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fb0ca49301b81b9f4208c98dd990eb987d87abf",
+      "size": 959,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9fb0ca49301b81b9f4208c98dd990eb987d87abf"
+    },
+    {
+      "path": "patches/wine/0029-winemac.drv-release-modifiers-that-went-up-in-anothe.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97d94ed443b60f77f97618247a5feeeed82e565b",
+      "size": 7003,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/97d94ed443b60f77f97618247a5feeeed82e565b"
+    },
+    {
+      "path": "patches/wine/0030-winemac-redraw-EA-App-after-focus-returns.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09ddc9719879241c49930fb2410ac1a16c07cf98",
+      "size": 3516,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/09ddc9719879241c49930fb2410ac1a16c07cf98"
+    },
+    {
+      "path": "patches/wine/0031-winemac.drv-Don-t-switch-the-global-macOS-input-sour.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f09da783f6a6c59eadc64eecfd2ff715783ee31",
+      "size": 1316,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5f09da783f6a6c59eadc64eecfd2ff715783ee31"
+    },
+    {
+      "path": "patches/wine/0032-opengl32-Keep-wglChoosePixelFormatARB-results-on-scr.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aa974883d7db9847ad9971d738f205c64903c5b",
+      "size": 2381,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0aa974883d7db9847ad9971d738f205c64903c5b"
+    },
+    {
+      "path": "patches/wine/0033-server-Poll-directories-for-change-notifications-on-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "800fee946859a535ced1922d95f1b63fb05cce27",
+      "size": 9725,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/800fee946859a535ced1922d95f1b63fb05cce27"
+    },
+    {
+      "path": "patches/wine/0034-server-Give-BUILTIN-Users-access-to-group-accessible.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b62c7cad3aa3551ef02c70801f2d8b54e416be83",
+      "size": 3229,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b62c7cad3aa3551ef02c70801f2d8b54e416be83"
+    },
+    {
+      "path": "patches/wine/0035-ntdll-server-Add-msync-an-opt-in-shared-memory-sync-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "243f103b01891c5f3c9c5d32a9936d2a2ea5def3",
+      "size": 147642,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/243f103b01891c5f3c9c5d32a9936d2a2ea5def3"
+    },
+    {
+      "path": "patches/wine/0036-server-Regenerate-protocol-for-msync-keep-upstream-s.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45f32ef5d7c7791463158fb951446271629d8e9e",
+      "size": 11819,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/45f32ef5d7c7791463158fb951446271629d8e9e"
+    },
+    {
+      "path": "patches/wine/0037-msync-Fixes-for-arm64-macOS-and-long-running-servers.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c78e5987d92b21605841d7f21647f57b4664274d",
+      "size": 10736,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c78e5987d92b21605841d7f21647f57b4664274d"
+    },
+    {
+      "path": "patches/wine/0038-winemac-add-GCMouse-raw-input-support.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7da0f186f2373afa416d3dcab4afc9e2df0db64",
+      "size": 12730,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b7da0f186f2373afa416d3dcab4afc9e2df0db64"
+    },
+    {
+      "path": "patches/wine/0039-winemac-manage-native-fullscreen-and-refresh-it-on-a.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "100898bdbc8b62dff319f2e39733fdbcdec2a021",
+      "size": 36752,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/100898bdbc8b62dff319f2e39733fdbcdec2a021"
+    },
+    {
+      "path": "patches/wine/0040-ntdll-Add-WineForge-s-verified-PE-patch-framework.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "557030b766cbcf9c808e0cafa01b456d93ec09d0",
+      "size": 11933,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/557030b766cbcf9c808e0cafa01b456d93ec09d0"
+    },
+    {
+      "path": "patches/wine/0041-ntdll-wow64-Notify-the-target-s-emulator-of-cross-pr.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98e0d45b71cd80b94adc69d4e4747452a6cc54f7",
+      "size": 4069,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/98e0d45b71cd80b94adc69d4e4747452a6cc54f7"
+    },
+    {
+      "path": "patches/wine/0042-steam-add-native-macOS-Steam-bridge.UPSTREAM",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f84392202f653d63af6917b330ef169d2c3eaa28",
+      "size": 612,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f84392202f653d63af6917b330ef169d2c3eaa28"
+    },
+    {
+      "path": "patches/wine/0043-steam.exe-Drop-a-dead-jsoncpp-include-that-makedep-c.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa942bd35fef9583d06eed7d67d555e3be68ced2",
+      "size": 15092,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/aa942bd35fef9583d06eed7d67d555e3be68ced2"
+    },
+    {
+      "path": "patches/wine/0044-steam.exe-Drop-another-dead-jsoncpp-amalgamation-inc.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb0e2d8e680c58e2c4c9e003deef178e7c2bd8a5",
+      "size": 822,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/eb0e2d8e680c58e2c4c9e003deef178e7c2bd8a5"
+    },
+    {
+      "path": "patches/wine/0045-configure-Restore-WINE_EXTERNAL-for-steam.exe-revert.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ec82a1710cd7da3eea38c4f6250c03b0e175109",
+      "size": 3430,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8ec82a1710cd7da3eea38c4f6250c03b0e175109"
+    },
+    {
+      "path": "patches/wine/0046-server-Initialize-the-thread-s-msync-wait-slot.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad1cc9a85c115e64300d361b51cd90949422132f",
+      "size": 869,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ad1cc9a85c115e64300d361b51cd90949422132f"
+    },
+    {
+      "path": "patches/wine/0047-server-Don-t-walk-the-msync-mutex-list-while-waking-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c92c75ad7a676da2e6cb5ea0fef812ad44159d6c",
+      "size": 2534,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c92c75ad7a676da2e6cb5ea0fef812ad44159d6c"
+    },
+    {
+      "path": "patches/wine/0048-ntdll-Route-Direct3D-modules-to-the-Mullion-DXMT-run.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e72c3d4bdd60fa53fdfbfff6a37f70dea20d9074",
+      "size": 28375,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e72c3d4bdd60fa53fdfbfff6a37f70dea20d9074"
+    },
+    {
+      "path": "patches/wine/0049-ntdll-Default-to-the-Mullion-backend-when-its-runtim.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41c83b88dc4c89e87910e2b4f0968ce2a9f8f097",
+      "size": 1903,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/41c83b88dc4c89e87910e2b4f0968ce2a9f8f097"
+    },
+    {
+      "path": "patches/wine/0050-ntdll-Make-WineMetalGL-the-default-OpenGL-when-it-is.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fa2f0edce070bf80ee965caeb4ec4f22c15767e",
+      "size": 4267,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7fa2f0edce070bf80ee965caeb4ec4f22c15767e"
+    },
+    {
+      "path": "patches/wine/0051-ntdll-Default-to-the-bundle-s-MoltenVK-ICD-and-GStre.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aafbb5a435359c00fb162a36b70c5c3037d66d55",
+      "size": 1941,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/aafbb5a435359c00fb162a36b70c5c3037d66d55"
+    },
+    {
+      "path": "patches/wine/0052-configure-Report-the-build-as-MetalSharp-Wine.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3efcbd6513fcf47eab72a1ddafd675d72c80ab2",
+      "size": 4205,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e3efcbd6513fcf47eab72a1ddafd675d72c80ab2"
+    },
+    {
+      "path": "patches/wine/0053-ntdll-Add-DXVK-as-an-opt-in-backend-for-x86_64-progr.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a20655ca2c94da2dcdee851c103b73d5ace8ac4",
+      "size": 10358,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9a20655ca2c94da2dcdee851c103b73d5ace8ac4"
+    },
+    {
+      "path": "patches/wine/0054-wine.inf-Install-Arial-Times-New-Roman-Courier-New-a.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c1ea45dd7c646246507d3bde823422efd9d8b04",
+      "size": 2119,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9c1ea45dd7c646246507d3bde823422efd9d8b04"
+    },
+    {
+      "path": "patches/wine/0055-MetalSharp-Wine-2.0.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d968bf6a2529efcc9a60aa25ecdbf44379702747",
+      "size": 463,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d968bf6a2529efcc9a60aa25ecdbf44379702747"
+    },
+    {
+      "path": "patches/wine/0056-kernelbase-ntdll-Keep-Chromium-s-GPU-thread-in-the-b.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24c2d2799521d2a53c756cb85511b841dcd0b631",
+      "size": 5722,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/24c2d2799521d2a53c756cb85511b841dcd0b631"
+    },
+    {
+      "path": "patches/wine/0057-winemac.drv-Copy-the-app-icon-entries-before-convert.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07e51ff4c4c26c7140399185f66f51e226b39c0e",
+      "size": 2459,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/07e51ff4c4c26c7140399185f66f51e226b39c0e"
+    },
+    {
+      "path": "patches/wine/0058-ntdll-Run-WFDXCompat-s-Rockstar-launcher-companion-o.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0227647ef31db6f2cc209df0b749e59034a76257",
+      "size": 26869,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0227647ef31db6f2cc209df0b749e59034a76257"
+    },
+    {
+      "path": "patches/wine/0059-MetalSharp-Wine-2.1.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1139fe7e991858f8c6ad85e5dc05c9de58b23cb1",
+      "size": 463,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1139fe7e991858f8c6ad85e5dc05c9de58b23cb1"
+    },
+    {
+      "path": "patches/wine/0060-ntdll-Add-VKD3D-Proton-as-an-opt-in-backend-for-x86_.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f3fe4996650b344957e049d4340fdf7b4e63870",
+      "size": 6816,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3f3fe4996650b344957e049d4340fdf7b4e63870"
+    },
+    {
+      "path": "patches/wine/0061-winevulkan-Convert-VkPhysicalDeviceLayeredApiVulkanP.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d42d310dfe2f410471e4d35707b63b865963889",
+      "size": 5683,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5d42d310dfe2f410471e4d35707b63b865963889"
+    },
+    {
+      "path": "patches/wine/0062-ntdll-Take-D3D10-11-from-VKD3D-Proton-s-directory-to.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "718dcbfcb319b103a697ff98dbf67bb632b64494",
+      "size": 1396,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/718dcbfcb319b103a697ff98dbf67bb632b64494"
+    },
+    {
+      "path": "patches/wine/0063-ntdll-run-FEX-without-TSO-emulation-by-default-FEX_T.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efd40fa42665445a26103f812319bd160d9af5b1",
+      "size": 1134,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/efd40fa42665445a26103f812319bd160d9af5b1"
+    },
+    {
+      "path": "patches/wine/0064-ntdll-server-send-directly-when-a-socket-send-needs-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "884a2c25ab365506ab81ac25b0a8803d9493a866",
+      "size": 6975,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/884a2c25ab365506ab81ac25b0a8803d9493a866"
+    },
+    {
+      "path": "patches/wine/0065-winemac-coalesce-pending-raw-GCMouse-mouse-moves-lik.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "625898b2a1555a9a957399bbc1a19c243d13d2d8",
+      "size": 1585,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/625898b2a1555a9a957399bbc1a19c243d13d2d8"
+    },
+    {
+      "path": "patches/wine/0066-ntdll-keep-FEX-s-L2-lookup-cache-on-by-default-FEX_D.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f6f15958943392732a7c1b4e0d31a25114776ec",
+      "size": 1074,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5f6f15958943392732a7c1b4e0d31a25114776ec"
+    },
+    {
+      "path": "patches/wine/0067-ntdll-keep-FEX-s-translated-code-on-disk-by-default-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c6d9217921595071551b09d64868d400fafdb75",
+      "size": 1086,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2c6d9217921595071551b09d64868d400fafdb75"
+    },
+    {
+      "path": "patches/wine/0068-ntdll-leave-FEX-s-disk-cache-off-by-default.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f18043416a8917e17879adfa80ac29ab799a301a",
+      "size": 1123,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f18043416a8917e17879adfa80ac29ab799a301a"
+    },
+    {
+      "path": "patches/wine/0069-ntdll-optional-QoS-classes-for-Windows-threads-on-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c543fe1cf182db1cf8981bcb3020a77994ded6a",
+      "size": 4957,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5c543fe1cf182db1cf8981bcb3020a77994ded6a"
+    },
+    {
+      "path": "patches/wine/0070-ntdll-msync-absolute-timeouts-single-handle-multiple.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06cfaa7e45edaa2d072b8adcc45d23d2fcb55e43",
+      "size": 12208,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/06cfaa7e45edaa2d072b8adcc45d23d2fcb55e43"
+    },
+    {
+      "path": "patches/wine/0071-wine.inf-Install-Microsoft-s-shader-compilers-DXC-AR.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bbbbc8738f1f7475b413e625de46cf6b20a4528",
+      "size": 2056,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8bbbbc8738f1f7475b413e625de46cf6b20a4528"
+    },
+    {
+      "path": "patches/wine/0072-Restore-WineForge-copyright-and-provenance-notices.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8d7d886d892997fbd3bcbe43a6107459aa32696",
+      "size": 17018,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e8d7d886d892997fbd3bcbe43a6107459aa32696"
+    },
+    {
+      "path": "patches/wine/0073-ntdll-keep-FEX-s-L1-lookup-cache-at-full-size-by-def.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e5e36a9858712a23a78edaf826c970827ca5f01",
+      "size": 1309,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6e5e36a9858712a23a78edaf826c970827ca5f01"
+    },
+    {
+      "path": "patches/wine/0074-ntdll-WINE_DUMP_EXEC-debugging-aid-dump-executable-n.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "785139a0d01b7590a4e804a4c340c4ed1e03fd12",
+      "size": 3433,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/785139a0d01b7590a4e804a4c340c4ed1e03fd12"
+    },
+    {
+      "path": "patches/wine/0075-ntdll-kernelbase-HideWineExports-hides-Wine-s-export.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ac7823efa4c64e1c521a7edb00176909a7b907a",
+      "size": 10132,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1ac7823efa4c64e1c521a7edb00176909a7b907a"
+    },
+    {
+      "path": "patches/wine/0076-ntdll-loader-exec-the-loader-from-its-own-bundle-win.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e2c12714bf34c5d543880dd2c5ebd6399cf7ae3",
+      "size": 2311,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2e2c12714bf34c5d543880dd2c5ebd6399cf7ae3"
+    },
+    {
+      "path": "patches/wine/0077-ntdll-a-lock-NtLockFile-takes-at-once-completes-thro.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f6c67e422a6cb65e491aec4e5b8372a2f653b98",
+      "size": 2253,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8f6c67e422a6cb65e491aec4e5b8372a2f653b98"
+    },
+    {
+      "path": "patches/wine/0078-ntdll-server-TSO-emulation-and-msync-on-by-default.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "717a700c9f42f8300f870830038e2da718145c82",
+      "size": 3394,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/717a700c9f42f8300f870830038e2da718145c82"
+    },
+    {
+      "path": "patches/wine/0079-MetalSharp-Wine-3.0.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3e541957889b3b1187e968ad419cf9a154782b6",
+      "size": 457,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c3e541957889b3b1187e968ad419cf9a154782b6"
+    },
+    {
+      "path": "patches/wine/0080-ntdll-a-program-s-folder-s-.metalsharp-launch.env-se.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45e6f05860e40f4eac888235f5649f2b2644e29b",
+      "size": 6235,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/45e6f05860e40f4eac888235f5649f2b2644e29b"
+    },
+    {
+      "path": "patches/wine/0081-kernelbase-.metalsharp-launch-exe-and-launch-args-us.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bfda76507a7dca502376169498a63c6ab3e1445",
+      "size": 6969,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9bfda76507a7dca502376169498a63c6ab3e1445"
+    },
+    {
+      "path": "patches/wine/0082-server-on-macOS-write_process_memory-also-writes-pag.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3310a8ee8b25ab8ea7c8459a0c93753d06475b9c",
+      "size": 4045,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3310a8ee8b25ab8ea7c8459a0c93753d06475b9c"
+    },
+    {
+      "path": "patches/wine/0083-ntdll-QueryWorkingSetEx-reads-residency-with-mincore.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "218576ea23faf0dba154893b200da50ce1cdb6c8",
+      "size": 1816,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/218576ea23faf0dba154893b200da50ce1cdb6c8"
+    },
+    {
+      "path": "patches/wine/0084-ntdll-NtRaiseHardError-logs-the-message-it-was-asked.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e179ddd6c53f8f52be9b1a2b2b18a350bed8084",
+      "size": 1498,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9e179ddd6c53f8f52be9b1a2b2b18a350bed8084"
+    },
+    {
+      "path": "patches/wine/0085-ntdll-Resolve-GLOBALROOT-and-GLOBALROOT-in-file-name.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a87b4196237e9f579025709abae2176cc0783a2",
+      "size": 3623,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5a87b4196237e9f579025709abae2176cc0783a2"
+    },
+    {
+      "path": "patches/wine/0086-ntdll-Implement-FileAllocationInformation-in-NtSetIn.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d21bbfafea7864d29ca7e3ee44652eac2531fee",
+      "size": 2321,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5d21bbfafea7864d29ca7e3ee44652eac2531fee"
+    },
+    {
+      "path": "patches/wine/0087-MetalSharp-Wine-4.0.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87930d88c7de26fc00faac21f712feb5f3a4c678",
+      "size": 457,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/87930d88c7de26fc00faac21f712feb5f3a4c678"
+    },
+    {
+      "path": "patches/wine/0088-winemac.drv-List-display-modes-without-kDisplayModeS.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47294e51fdb681b0d9e2747a397e21c914732eeb",
+      "size": 2104,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/47294e51fdb681b0d9e2747a397e21c914732eeb"
+    },
+    {
+      "path": "patches/wine/0089-winemac.drv-Keep-the-focus-event-of-a-window-Wine-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9033c88ca2954c674f697659d39ebdda757139f",
+      "size": 1751,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c9033c88ca2954c674f697659d39ebdda757139f"
+    },
+    {
+      "path": "patches/wine/0090-winemac.drv-Decode-BC7-2D-array-textures-to-RGBA8-fo.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aff9157df42267841a3d6b70a4658e44cf66928c",
+      "size": 79710,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/aff9157df42267841a3d6b70a4658e44cf66928c"
+    },
+    {
+      "path": "patches/wine/0091-win32u-Draw-child-windows-whose-parent-belongs-to-an.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01cf03f596d4b035378754350039583260d27f2d",
+      "size": 14412,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/01cf03f596d4b035378754350039583260d27f2d"
+    },
+    {
+      "path": "patches/wine/0092-win32u-Don-t-let-a-hung-window-stop-the-painting-of-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a059edfb3c039b0ecb0d311b6bc337b1c1da3df7",
+      "size": 1987,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a059edfb3c039b0ecb0d311b6bc337b1c1da3df7"
+    },
+    {
+      "path": "patches/wine/0093-wined3d-Query-the-Vulkan-driver-s-properties.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99c95dc42af84daaed4a523dbbe3cdeefb781002",
+      "size": 2288,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/99c95dc42af84daaed4a523dbbe3cdeefb781002"
+    },
+    {
+      "path": "patches/wine/0094-wined3d-Don-t-use-multiple-viewports-on-MoltenVK.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4eb26101d465e11943dde195938a50229218022c",
+      "size": 1492,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4eb26101d465e11943dde195938a50229218022c"
+    },
+    {
+      "path": "patches/wine/0095-wined3d-Trim-the-render-area-of-draws-without-attach.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ab68d4740aa39818dcd2c62372399fd9f788687",
+      "size": 5885,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6ab68d4740aa39818dcd2c62372399fd9f788687"
+    },
+    {
+      "path": "patches/wine/0096-wined3d-Create-MoltenVK-swapchains-with-three-images.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "049af482abe723821b7c85b2d5201f3c11581a22",
+      "size": 1429,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/049af482abe723821b7c85b2d5201f3c11581a22"
+    },
+    {
+      "path": "patches/wine/0097-wined3d-Resize-a-swapchain-to-at-least-1x1.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e23e13a30b120d0f770b517cb896d576faa34141",
+      "size": 1263,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e23e13a30b120d0f770b517cb896d576faa34141"
+    },
+    {
+      "path": "patches/wine/0098-wined3d-Don-t-check-GL_RGB_422_APPLE-cube-maps-as-re.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a7e65768cae6fc819e6c608edc9d52e1e362e46",
+      "size": 1740,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4a7e65768cae6fc819e6c608edc9d52e1e362e46"
+    },
+    {
+      "path": "patches/wine/0099-winemac.drv-Bring-Wine-to-the-front-when-it-shows-a-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d001fc53b15485837849b0342558568ec98d5c5d",
+      "size": 2727,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d001fc53b15485837849b0342558568ec98d5c5d"
+    },
+    {
+      "path": "patches/wine/0100-wined3d-Run-the-Vulkan-renderer-at-feature-level-10-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c97b0e92879d50bc7084b2bcf87e3f16dfa81a1a",
+      "size": 5950,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c97b0e92879d50bc7084b2bcf87e3f16dfa81a1a"
+    },
+    {
+      "path": "patches/wine/0101-winemac.drv-Keep-ELDEN-RING-out-of-native-macOS-full.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "de05038e782615f9984e1d2818ebb9d0e3b07f5d",
+      "size": 3231,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/de05038e782615f9984e1d2818ebb9d0e3b07f5d"
+    },
+    {
+      "path": "patches/wine/0102-ntdll-Fit-a-game-s-saved-resolution-to-the-main-disp.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "297b314697c3997e2e2af3a0bed69e547a6d6ae7",
+      "size": 24100,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/297b314697c3997e2e2af3a0bed69e547a6d6ae7"
+    },
+    {
+      "path": "patches/wine/0103-ntdll-win32u-Show-a-MetalFX-game-the-main-display-di.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30fc1097a0476c2b1e6ad404ec3dc357b4fed612",
+      "size": 22315,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/30fc1097a0476c2b1e6ad404ec3dc357b4fed612"
+    },
+    {
+      "path": "patches/wine/0104-ntdll-win32u-winemac.conf-names-the-GPU-a-game-sees-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6600ccc1e763011cde6c8130ed6034220831958",
+      "size": 19172,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a6600ccc1e763011cde6c8130ed6034220831958"
+    },
+    {
+      "path": "patches/wine/0105-ntdll-HideWineExports-by-default-for-The-Witcher-3-a.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df77690eb8e2d0f9f5f5419e610e4ab75ef02fb6",
+      "size": 4157,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/df77690eb8e2d0f9f5f5419e610e4ab75ef02fb6"
+    },
+    {
+      "path": "patches/wine/0106-ntdll-Set-up-every-game-that-comes-with-DLSS-for-DLS.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ee66f64f794a3cc4c97e691ca468bdc578c5ddc",
+      "size": 17051,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9ee66f64f794a3cc4c97e691ca468bdc578c5ddc"
+    },
+    {
+      "path": "patches/wine/0107-ntdll-Fit-The-Witcher-3-s-saved-resolution-to-the-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84c1206f75c62758deecadc9556d221f247c0ee1",
+      "size": 8550,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/84c1206f75c62758deecadc9556d221f247c0ee1"
+    },
+    {
+      "path": "patches/wine/0108-ntdll-win32u-MetalFX-and-DLSS-on-VKD3D-Proton-s-lane.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30666ca812e891b0860720c035274d08005f33c0",
+      "size": 10222,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/30666ca812e891b0860720c035274d08005f33c0"
+    },
+    {
+      "path": "patches/wine/0109-ntdll-Load-VKD3D-Proton-s-lane-s-own-NGX-core-and-NV.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c0410dd7bcc7839541196136355c4a4da211dd5",
+      "size": 1481,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3c0410dd7bcc7839541196136355c4a4da211dd5"
+    },
+    {
+      "path": "patches/wine/0110-win32u-Don-t-report-a-MetalFX-upscaled-swapchain-as-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51b6c7de041197573ea16ba755869ccd99340e0e",
+      "size": 4116,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/51b6c7de041197573ea16ba755869ccd99340e0e"
+    },
+    {
+      "path": "patches/wine/0111-winemac.drv-Keep-ELDEN-RING-out-of-native-fullscreen.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b63f08ecbec2ab9e13fd5a681fa037b5a26ab4d",
+      "size": 2536,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6b63f08ecbec2ab9e13fd5a681fa037b5a26ab4d"
+    },
+    {
+      "path": "patches/wine/0112-ntdll-DLSS-and-MetalFX-on-DXVK-s-lane-too.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb62a701cbcb945d849d28d0552e906aad872185",
+      "size": 4501,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/cb62a701cbcb945d849d28d0552e906aad872185"
+    },
+    {
+      "path": "patches/wine/0113-winemac.drv-Keep-MetalFX-games-out-of-native-fullscr.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89b8f2f5422270a0b23114808b7e9cd29dc9cba0",
+      "size": 1776,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/89b8f2f5422270a0b23114808b7e9cd29dc9cba0"
+    },
+    {
+      "path": "patches/wine/0114-ntdll-Show-OpenGL-lane-games-the-MetalFX-display-siz.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca88efb913bcf555996decfd77c875a6e209be82",
+      "size": 2266,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ca88efb913bcf555996decfd77c875a6e209be82"
+    },
+    {
+      "path": "patches/wine/0115-ntdll-Trace-the-programs-of-a-folder-with-.metalshar.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f084e9ad7d93d9103ba69daca36ad34926f476e0",
+      "size": 8164,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f084e9ad7d93d9103ba69daca36ad34926f476e0"
+    },
+    {
+      "path": "patches/wine/0116-ntdll-Don-t-keep-a-file-descriptor-per-in-process-sy.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc562ca44af237df5eadef1c7a1f115a27831e57",
+      "size": 1960,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bc562ca44af237df5eadef1c7a1f115a27831e57"
+    },
+    {
+      "path": "patches/wine/0117-loader-ntdll-Keep-4G-8G-free-for-64-bit-images-on-ar.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c78ec6e02b04d07b71fe483bede8978bf5a6e91",
+      "size": 2985,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0c78ec6e02b04d07b71fe483bede8978bf5a6e91"
+    },
+    {
+      "path": "patches/wine/0118-Revert-loader-ntdll-Keep-4G-8G-free-for-64-bit-image.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0991339eaf0f9a291bd951aadffe75e466a83a1",
+      "size": 2563,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b0991339eaf0f9a291bd951aadffe75e466a83a1"
+    },
+    {
+      "path": "patches/wine/0119-ntdll-Also-apply-program-folder-.metalsharp-launch.l.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0dbeb17f13161c007c3c2cf267f5921c0aa5356e",
+      "size": 2695,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0dbeb17f13161c007c3c2cf267f5921c0aa5356e"
+    },
+    {
+      "path": "patches/wine/0120-winemac.drv-Carry-GCMouse-s-fractional-deltas-to-the.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b06ea4563f060171af2b848cb1e057603ae5bde0",
+      "size": 2415,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b06ea4563f060171af2b848cb1e057603ae5bde0"
+    },
+    {
+      "path": "patches/wine/0121-win32u-Report-hardware-accelerated-GPU-scheduling-in.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bad1edbb99f61c466f256139ef4a80a5e6f716eb",
+      "size": 1907,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bad1edbb99f61c466f256139ef4a80a5e6f716eb"
+    },
+    {
+      "path": "patches/wine/0122-ntdll-Show-Hogwarts-Legacy-no-ray-tracing-on-Mullion.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ef8764cd08c11ecbee90d92cfbee49e5be77fbf",
+      "size": 4177,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1ef8764cd08c11ecbee90d92cfbee49e5be77fbf"
+    },
+    {
+      "path": "patches/wine/0123-win32u-Vulkan-initialization-survives-the-display-dr.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18d278f60862d15be1f1dffe9cf2f72598bc1213",
+      "size": 5030,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/18d278f60862d15be1f1dffe9cf2f72598bc1213"
+    },
+    {
+      "path": "patches/wine/0124-win32u-Scale-a-MetalFX-game-s-Vulkan-surface-as-its-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9efa24058f78aa18db1b96476a5e5cc84ab6b73e",
+      "size": 2182,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9efa24058f78aa18db1b96476a5e5cc84ab6b73e"
+    },
+    {
+      "path": "patches/wine/0125-wined3d-Run-Crusader-Kings-II-without-the-command-st.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d90cc19162091c89967a577956169a66f0927d95",
+      "size": 1421,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d90cc19162091c89967a577956169a66f0927d95"
+    },
+    {
+      "path": "patches/wine/0126-ntdll-Start-an-x64-thread-entered-on-a-hybrid-module.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32eb4330ae04a4a11dfb0fb9a7b3a118f06deba2",
+      "size": 5595,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/32eb4330ae04a4a11dfb0fb9a7b3a118f06deba2"
+    },
+    {
+      "path": "patches/wine/0127-win32u-winemac.drv-Keep-the-cursor-in-a-game-s-fulls.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "640c3bc2555d80c350d2f005904b91017b3beeee",
+      "size": 11182,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/640c3bc2555d80c350d2f005904b91017b3beeee"
+    },
+    {
+      "path": "patches/wine/0128-ntdll-wow64-Tell-the-emulator-about-data-views-mappe.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fb5827d79908c25bd006c2342eba6ea24e0baf9",
+      "size": 3199,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9fb5827d79908c25bd006c2342eba6ea24e0baf9"
+    },
+    {
+      "path": "patches/wine/0129-MetalSharp-Wine-5.0.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93b4030d012189d65a7d38c5ed229c613e960002",
+      "size": 456,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/93b4030d012189d65a7d38c5ed229c613e960002"
+    },
+    {
+      "path": "patches/wine/0130-ntdll-Compile-MoltenVK-pipelines-on-the-calling-thre.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5bd1c773779611412fe6e05f3fa1411ac0555fd",
+      "size": 5239,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e5bd1c773779611412fe6e05f3fa1411ac0555fd"
+    },
+    {
+      "path": "patches/wine/0131-ntdll-Set-the-MoltenVK-compile-variables-without-app.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "490f46ee38a3191ee898d47dd71a7aec70b542e0",
+      "size": 2201,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/490f46ee38a3191ee898d47dd71a7aec70b542e0"
+    },
+    {
+      "path": "patches/wine/0132-ntdll-Tell-the-emulator-about-every-data-section-vie.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa36afc79c479cf45b4bb4493bd8d4fd50473bda",
+      "size": 2797,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/fa36afc79c479cf45b4bb4493bd8d4fd50473bda"
+    },
+    {
+      "path": "patches/wine/0133-ntdll-Pass-x64-debug-registers-to-the-ARM64EC-emulat.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4d0dc3ac3b27dd253b31d8108ae245588e7bced",
+      "size": 4719,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e4d0dc3ac3b27dd253b31d8108ae245588e7bced"
+    },
+    {
+      "path": "patches/wine/0134-ntdll-wineboot-Report-the-emulated-TSC-s-frequency-a.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbb2e232b01a52b352321b565e12120d1c05138a",
+      "size": 3125,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bbb2e232b01a52b352321b565e12120d1c05138a"
+    },
+    {
+      "path": "patches/wine/0135-ntdll-Bound-RtlIsEcCode-to-the-user-address-space-an.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bbb9fde74009007f224e850ba8bdeb4aa7e9a8b1",
+      "size": 2770,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bbb9fde74009007f224e850ba8bdeb4aa7e9a8b1"
+    },
+    {
+      "path": "patches/wine/0136-win32u-Faster-cold-program-starts.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0c5995935f84d76d1ae1d7828c0f0f9dad08ff3",
+      "size": 6576,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c0c5995935f84d76d1ae1d7828c0f0f9dad08ff3"
+    },
+    {
+      "path": "patches/wine/0137-win32u-Create-HKLM-Software-Wine-as-a-lasting-key-be.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c1ed1bfe12d001b9959fe3b912451d797b34280",
+      "size": 2957,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1c1ed1bfe12d001b9959fe3b912451d797b34280"
+    },
+    {
+      "path": "patches/wine/0138-ntdll-Give-an-x64-exception-context-its-segment-regi.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6f64674cca110fa3f5dee316d23df3f7fe8fc02",
+      "size": 3757,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b6f64674cca110fa3f5dee316d23df3f7fe8fc02"
+    },
+    {
+      "path": "patches/wine/0139-MetalSharp-Wine-6.0.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa617298958e5aeceb9b76b2585ce237eeae0dcb",
+      "size": 456,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/aa617298958e5aeceb9b76b2585ce237eeae0dcb"
+    },
+    {
+      "path": "patches/wine/0140-setupapi-Skip-a-Wine-source-directory-that-is-not-in.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c00278fbaa87f6e56a111606a6cd21a9c196a83",
+      "size": 1735,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4c00278fbaa87f6e56a111606a6cd21a9c196a83"
+    },
+    {
+      "path": "patches/wine/0141-ntdll-Apply-Proton-s-per-game-rules-to-the-programs-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61d2a615613c940272370be03a1b1965c61e9f00",
+      "size": 14770,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/61d2a615613c940272370be03a1b1965c61e9f00"
+    },
+    {
+      "path": "patches/wine/0142-Proton-s-EasyAntiCheat-and-BattlEye-support-from-Val.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9551b2d1de1d488a447676280ab97b9f95c7a429",
+      "size": 25470,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9551b2d1de1d488a447676280ab97b9f95c7a429"
+    },
+    {
+      "path": "patches/wine/0143-ntdll-Send-the-system-calls-of-registered-Linux-libr.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8971f1240de0410673c1465ea5597138c94bbac2",
+      "size": 4882,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8971f1240de0410673c1465ea5597138c94bbac2"
+    },
+    {
+      "path": "patches/wine/0144-ntdll-Report-a-path-through-a-file-as-a-missing-path.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d09924c883f22402e74e94cd6519b64369ff4c2a",
+      "size": 1553,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d09924c883f22402e74e94cd6519b64369ff4c2a"
+    },
+    {
+      "path": "patches/wine/0145-ntdll-Tell-a-thread-that-restricted-its-affinity-tha.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9c407d512ffa6ff7ed072961abb00b0570c9d50",
+      "size": 2450,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d9c407d512ffa6ff7ed072961abb00b0570c9d50"
+    },
+    {
+      "path": "patches/wine/0146-server-Return-a-process-s-memory-counters-on-macOS.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8fa4f239ce4bc5c162a571165e96688ac3e5ae3",
+      "size": 2303,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d8fa4f239ce4bc5c162a571165e96688ac3e5ae3"
+    },
+    {
+      "path": "patches/wine/0147-server-Report-unreadable-memory-as-a-partial-copy-on.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a30bd6f06624e03541cd77967fec2c32347cd5ca",
+      "size": 1208,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a30bd6f06624e03541cd77967fec2c32347cd5ca"
+    },
+    {
+      "path": "patches/wine/0148-server-Report-directory-changes-as-they-happen-on-ma.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae7e30b3f601bebde7595e708b9b86e56777531b",
+      "size": 14821,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ae7e30b3f601bebde7595e708b9b86e56777531b"
+    },
+    {
+      "path": "patches/wine/0149-ws2_32-Resolve-the-computer-s-own-name-and-report-an.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d6529513eae816a0c0db208b6eee37fdd85ae8c",
+      "size": 4040,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7d6529513eae816a0c0db208b6eee37fdd85ae8c"
+    },
+    {
+      "path": "patches/wine/0150-server-Keep-a-TCP-address-with-the-socket-listening-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "177e6a96a63562dca41b4fa0e6aa1a5fccf14553",
+      "size": 11478,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/177e6a96a63562dca41b4fa0e6aa1a5fccf14553"
+    },
+    {
+      "path": "patches/wine/0151-server-Try-a-send-or-receive-on-an-unconnected-strea.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1eb93666f385dce8e3e99072f6abd1122f23029e",
+      "size": 2641,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1eb93666f385dce8e3e99072f6abd1122f23029e"
+    },
+    {
+      "path": "patches/wine/0152-ntdll-Give-socket-options-their-Windows-values-and-s.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f550b548a0653df41ceac027bb28651ec3d4dcf",
+      "size": 11634,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3f550b548a0653df41ceac027bb28651ec3d4dcf"
+    },
+    {
+      "path": "patches/wine/0153-ntdll-Allow-copy-on-write-protection-of-a-read-only-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c224eb22d870adfd59fa16c61f25ec1e4e7eee32",
+      "size": 3307,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c224eb22d870adfd59fa16c61f25ec1e4e7eee32"
+    },
+    {
+      "path": "patches/wine/0154-ntdll-Answer-selector-queries-on-ARM64-as-Windows-do.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ab5deff40607ba67b2a75dca45108bb346c10d0",
+      "size": 1455,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9ab5deff40607ba67b2a75dca45108bb346c10d0"
+    },
+    {
+      "path": "patches/wine/0155-ntdll-Open-write-watched-pages-before-reading-into-t.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e6918bee2abbdc29acb035bb2f5c00032a9f37e",
+      "size": 3760,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3e6918bee2abbdc29acb035bb2f5c00032a9f37e"
+    },
+    {
+      "path": "patches/wine/0156-server-Let-a-TCP-socket-connect-again-after-a-failed.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a2a719353188f5cca35b94d787b98f07c16a8a9",
+      "size": 1877,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5a2a719353188f5cca35b94d787b98f07c16a8a9"
+    },
+    {
+      "path": "patches/wine/0157-ntdll-Implement-IP_UNICAST_IF-and-IPV6_UNICAST_IF-wi.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3693b6dbf299e036202ea303deda62caad940295",
+      "size": 3037,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3693b6dbf299e036202ea303deda62caad940295"
+    },
+    {
+      "path": "patches/wine/0158-MetalSharp-Wine-7.0.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d19e9c3a5739eb59bc6f35a4e726d9471b3efac",
+      "size": 479,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2d19e9c3a5739eb59bc6f35a4e726d9471b3efac"
+    },
+    {
+      "path": "patches/wine/0159-ntdll-Proton-s-exports-for-the-anti-cheat-runtimes.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ada60766474ee6a7c8efa55fb619eee090f35be6",
+      "size": 8770,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ada60766474ee6a7c8efa55fb619eee090f35be6"
+    },
+    {
+      "path": "patches/wine/0160-ntdll-Load-the-Linux-module-host-into-programs-that-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2f96cf11d7300f7b70d321b1af088f05fdb0028",
+      "size": 4472,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a2f96cf11d7300f7b70d321b1af088f05fdb0028"
+    },
+    {
+      "path": "patches/wine/0161-ntdll-Load-the-Linux-module-host-bundled-with-Wine.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64f0ca579040e7f87036767c07a69477ddbf831a",
+      "size": 5453,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/64f0ca579040e7f87036767c07a69477ddbf831a"
+    },
+    {
+      "path": "patches/wine/0162-MetalSharp-Wine-6.5.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e5fecd885e4e1c72904235c3b94fe2a2a2ccb91",
+      "size": 465,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8e5fecd885e4e1c72904235c3b94fe2a2a2ccb91"
+    },
+    {
+      "path": "patches/wine/0163-kernelbase-A-launcher-rule-s-blocked-argument-is-a-w.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78d147dec2a15e3b4a89800edefcb9fd75528b4a",
+      "size": 2594,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/78d147dec2a15e3b4a89800edefcb9fd75528b4a"
+    },
+    {
+      "path": "patches/wine/0164-kernelbase-Steam-s-web-helper-runs-SwiftShader-for-W.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1105a069b2cc28b6afdc092d11f343bf07755f51",
+      "size": 2014,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1105a069b2cc28b6afdc092d11f343bf07755f51"
+    },
+    {
+      "path": "patches/wine/0165-kernelbase-Ubisoft-Connect-s-browser-runs-SwiftShade.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6f91509bd1f3f0acd535045c51f9a203984e4f5",
+      "size": 2156,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f6f91509bd1f3f0acd535045c51f9a203984e4f5"
+    },
+    {
+      "path": "patches/wine/0166-kernelbase-ntdll-Every-Chromium-browser-draws-its-UI.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1725b5529bad26034e8b97256ddb3dfd66bdb7f",
+      "size": 10439,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c1725b5529bad26034e8b97256ddb3dfd66bdb7f"
+    },
+    {
+      "path": "patches/wine/0167-kernelbase-Edge-WebView2-gets-its-runtime-and-draws-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82eac7fd543301fe121fc912da7a96953237b919",
+      "size": 9616,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/82eac7fd543301fe121fc912da7a96953237b919"
+    },
+    {
+      "path": "patches/wine/0168-win32u-winemac.drv-a-child-window-in-another-process.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a7db400632f4abc9057b2535b8204dfdd1d6632",
+      "size": 24948,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2a7db400632f4abc9057b2535b8204dfdd1d6632"
+    },
+    {
+      "path": "patches/wine/0169-mscoree-a-program-s-AppDefaults-Mono-key-adds-folder.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efc4cd418c4a0a7e4b54c1fcce1af8672a876f01",
+      "size": 6931,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/efc4cd418c4a0a7e4b54c1fcce1af8672a876f01"
+    },
+    {
+      "path": "patches/wine/0170-mscoree-appwiz.cpl-Wine-Mono-11.3.99.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "603249444751ad3ee3b0e4a4b72e127f50775678",
+      "size": 2274,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/603249444751ad3ee3b0e4a4b72e127f50775678"
+    },
+    {
+      "path": "patches/wine/0171-MetalSharp-Wine-7.0.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "365448c0bafe85e40e826194e49fa9528e47c9ad",
+      "size": 479,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/365448c0bafe85e40e826194e49fa9528e47c9ad"
+    },
+    {
+      "path": "patches/winemetalgl",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "55ee38cb94ef4594fedae4265ae67edc1c147479",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/55ee38cb94ef4594fedae4265ae67edc1c147479"
+    },
+    {
+      "path": "patches/winemetalgl/0001-Wine-module-for-native-arm64-Wine-MetalSharp-s-Wine-.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "848732256216e4d1ecea45386bcbf5882b6cabba",
+      "size": 7529,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/848732256216e4d1ecea45386bcbf5882b6cabba"
+    },
+    {
+      "path": "patches/winemetalgl/0002-build-wine-module-arm64-Relative-install-name-for-wi.patch",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac1f02ec54f68a7c10a3164e7ee342b49947fbf8",
+      "size": 1144,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ac1f02ec54f68a7c10a3164e7ee342b49947fbf8"
+    },
+    {
+      "path": "resources",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a9550ec24b88d4b0ff8774c039257acbe16ece15",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/a9550ec24b88d4b0ff8774c039257acbe16ece15"
+    },
+    {
+      "path": "resources/MetalSharp-Wine.icon",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8002687940863a86ad236a56db2773bbcc87341f",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/8002687940863a86ad236a56db2773bbcc87341f"
+    },
+    {
+      "path": "resources/MetalSharp-Wine.icon/Assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa2ee27f12bcb190257863d33eef9697b2cad2d5",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/aa2ee27f12bcb190257863d33eef9697b2cad2d5"
+    },
+    {
+      "path": "resources/MetalSharp-Wine.icon/Assets/image-1792764306982.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bda98d1eafa3b82d526245148c8da7da7f3282e9",
+      "size": 767402,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bda98d1eafa3b82d526245148c8da7da7f3282e9"
+    },
+    {
+      "path": "resources/MetalSharp-Wine.icon/icon.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb4edcb7567db06227521a873680c36119a1b2f5",
+      "size": 1030,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bb4edcb7567db06227521a873680c36119a1b2f5"
+    },
+    {
+      "path": "resources/appcompat.env",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "576ed412b4b348e93ecb5ff8f64ce6ebd6a13f08",
+      "size": 16148,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/576ed412b4b348e93ecb5ff8f64ce6ebd6a13f08"
+    },
+    {
+      "path": "resources/webview2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d3561e9b2af510227cf6e0aa457d02e5d6a4d593",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/d3561e9b2af510227cf6e0aa457d02e5d6a4d593"
+    },
+    {
+      "path": "resources/webview2/MicrosoftEdgeWebview2Setup.exe",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "100de21dfe7c5039a9af1a8da270b80d9a53cdc2",
+      "size": 1897688,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/100de21dfe7c5039a9af1a8da270b80d9a53cdc2"
+    },
+    {
+      "path": "resources/winemac.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87080a1a16ebe48b21ca1be7c1791bf822f6befb",
+      "size": 956,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/87080a1a16ebe48b21ca1be7c1791bf822f6befb"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c80fc7c3c2160d99411dbe3c5bf65edfcec0cb90",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/c80fc7c3c2160d99411dbe3c5bf65edfcec0cb90"
+    },
+    {
+      "path": "scripts/audit-macho.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "774ff3f003d53db499f8ad0615d37988f7a9ac01",
+      "size": 2048,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/774ff3f003d53db499f8ad0615d37988f7a9ac01"
+    },
+    {
+      "path": "scripts/build-all.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cb2f7029ab4bc228bd9164f8ac0e783f04051363",
+      "size": 496,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/cb2f7029ab4bc228bd9164f8ac0e783f04051363"
+    },
+    {
+      "path": "scripts/build-arm64ec-runtimes.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e5be8bf0ae246b30f766dfe84347d26af95c1b50",
+      "size": 647,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e5be8bf0ae246b30f766dfe84347d26af95c1b50"
+    },
+    {
+      "path": "scripts/build-cabextract.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a120fe767200792dde8b94e82b57bac77930427",
+      "size": 1198,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4a120fe767200792dde8b94e82b57bac77930427"
+    },
+    {
+      "path": "scripts/build-deps-x86_64.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a47057263f5009fcc76fda31b2f634c2d74e5af",
+      "size": 6630,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8a47057263f5009fcc76fda31b2f634c2d74e5af"
+    },
+    {
+      "path": "scripts/build-deps.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4aaa0ccb8789a830b32beccbba0df8512afa09be",
+      "size": 8370,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/4aaa0ccb8789a830b32beccbba0df8512afa09be"
+    },
+    {
+      "path": "scripts/build-dxvk-macos.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "91bd3f18905be223d822bc50a91ecfc6a4e0e3a9",
+      "size": 1196,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/91bd3f18905be223d822bc50a91ecfc6a4e0e3a9"
+    },
+    {
+      "path": "scripts/build-fex.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b1a9eff0234c6ff063b70c176a0b5ea2cb5424c3",
+      "size": 2860,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b1a9eff0234c6ff063b70c176a0b5ea2cb5424c3"
+    },
+    {
+      "path": "scripts/build-innoextract.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c0d5947c4c882f0ead81ff8804e0f136f6e839b",
+      "size": 3042,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2c0d5947c4c882f0ead81ff8804e0f136f6e839b"
+    },
+    {
+      "path": "scripts/build-linuxhost.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1a4459564856e3a8761c18d27529f5a7180fd99",
+      "size": 1026,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c1a4459564856e3a8761c18d27529f5a7180fd99"
+    },
+    {
+      "path": "scripts/build-llvm15.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61b4b52d30077304233aa2bcdfc9ddefef544205",
+      "size": 1818,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/61b4b52d30077304233aa2bcdfc9ddefef544205"
+    },
+    {
+      "path": "scripts/build-mullion-x86_64.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bce5b502975ca58ddd3aac0ba960845b5ec7531",
+      "size": 3206,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1bce5b502975ca58ddd3aac0ba960845b5ec7531"
+    },
+    {
+      "path": "scripts/build-mullion.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c78b3730b6475a52e9a3a77aea656a33226f4b27",
+      "size": 3687,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c78b3730b6475a52e9a3a77aea656a33226f4b27"
+    },
+    {
+      "path": "scripts/build-tests.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7bd4e3120ae158a4d6e1de68baaf154f6754529f",
+      "size": 1333,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7bd4e3120ae158a4d6e1de68baaf154f6754529f"
+    },
+    {
+      "path": "scripts/build-wfdxcompat.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7854ce02faf4b1dead0329fc34c837297e5b6584",
+      "size": 868,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7854ce02faf4b1dead0329fc34c837297e5b6584"
+    },
+    {
+      "path": "scripts/build-wine-x86_64.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c36053e5f5ae1bbfbe3fd39883ef59e710222a78",
+      "size": 1739,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c36053e5f5ae1bbfbe3fd39883ef59e710222a78"
+    },
+    {
+      "path": "scripts/build-wine.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "803fa5fd7b5659b0765914943be5eccc3c685fa1",
+      "size": 1292,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/803fa5fd7b5659b0765914943be5eccc3c685fa1"
+    },
+    {
+      "path": "scripts/build-winemetalgl-x86_64.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "23980bc334c3b46f1a571a4e7bebe683facc03aa",
+      "size": 3110,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/23980bc334c3b46f1a571a4e7bebe683facc03aa"
+    },
+    {
+      "path": "scripts/build-winemetalgl.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e65df9750ae088c80971e1df5c16f06d3e7ddd6",
+      "size": 2227,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/1e65df9750ae088c80971e1df5c16f06d3e7ddd6"
+    },
+    {
+      "path": "scripts/config.site",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4a524d4f04f1a8bf39a80907e340dbc20dcf478",
+      "size": 2164,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b4a524d4f04f1a8bf39a80907e340dbc20dcf478"
+    },
+    {
+      "path": "scripts/config.site.gettext",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd6b76e906c71ed71dec5d84366c7e3632375e83",
+      "size": 2165,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bd6b76e906c71ed71dec5d84366c7e3632375e83"
+    },
+    {
+      "path": "scripts/env.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bad2c9db2ee3aa575f20ed8acad37c534d2a33ab",
+      "size": 1799,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bad2c9db2ee3aa575f20ed8acad37c534d2a33ab"
+    },
+    {
+      "path": "scripts/fetch-addons.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d8c3fe720021401ed0c54ae713f934e6c82aabc",
+      "size": 1813,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0d8c3fe720021401ed0c54ae713f934e6c82aabc"
+    },
+    {
+      "path": "scripts/fetch-fonts.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aba1dd564b9246eed983aba6dfa8136ca423134e",
+      "size": 1807,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/aba1dd564b9246eed983aba6dfa8136ca423134e"
+    },
+    {
+      "path": "scripts/fetch-sources.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f9c4d629c592893dbf76d216930db187bece0d3",
+      "size": 2897,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7f9c4d629c592893dbf76d216930db187bece0d3"
+    },
+    {
+      "path": "scripts/macos-floor.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c714d4de26e82751c961443bc2dd142b37982331",
+      "size": 6785,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c714d4de26e82751c961443bc2dd142b37982331"
+    },
+    {
+      "path": "scripts/package-x86_64.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c5e0772e41cbce6a2ede0591ad4a7d6a40bce520",
+      "size": 28625,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c5e0772e41cbce6a2ede0591ad4a7d6a40bce520"
+    },
+    {
+      "path": "scripts/package.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0d30ffce58ba5293ee65607002d0e3edcc1d3885",
+      "size": 7852,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0d30ffce58ba5293ee65607002d0e3edcc1d3885"
+    },
+    {
+      "path": "scripts/rename-font.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c68886c3ed9dfe68e2e6222b2b710e2ee41dbb29",
+      "size": 911,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c68886c3ed9dfe68e2e6222b2b710e2ee41dbb29"
+    },
+    {
+      "path": "scripts/run-bench.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2a166f70e5c359a38ff8eb8c81b604c9630630a",
+      "size": 5885,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e2a166f70e5c359a38ff8eb8c81b604c9630630a"
+    },
+    {
+      "path": "scripts/run-winetest.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "50c4f45876843b4b798f7386180fd2d11652d937",
+      "size": 2179,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/50c4f45876843b4b798f7386180fd2d11652d937"
+    },
+    {
+      "path": "scripts/sign-app.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14aeca67e4bb27c72be109155a5f7d7dc46cb08a",
+      "size": 7521,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/14aeca67e4bb27c72be109155a5f7d7dc46cb08a"
+    },
+    {
+      "path": "scripts/stage-dxvk.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "574d827ceac3d4e9a7e4cfea394da58a9c1c21fb",
+      "size": 1970,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/574d827ceac3d4e9a7e4cfea394da58a9c1c21fb"
+    },
+    {
+      "path": "scripts/stage-metalsharp-assets.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35be9802cf6d6e04a848aac96f144dbab4f03a2c",
+      "size": 2883,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/35be9802cf6d6e04a848aac96f144dbab4f03a2c"
+    },
+    {
+      "path": "scripts/stage-metalsharp-redist.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d8dfcc9f65dff01210722071fbf665333326850",
+      "size": 3110,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8d8dfcc9f65dff01210722071fbf665333326850"
+    },
+    {
+      "path": "scripts/stage-moltenvk.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "616067835925d269a2130f8ac349430db5d8a851",
+      "size": 1200,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/616067835925d269a2130f8ac349430db5d8a851"
+    },
+    {
+      "path": "scripts/stage-shader-compilers.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ab73bbe213884b61c2fbc3130ae05ea8a319cca",
+      "size": 2913,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/9ab73bbe213884b61c2fbc3130ae05ea8a319cca"
+    },
+    {
+      "path": "scripts/stage-vkd3d-proton.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67e405ead828a223405237122494a026cf9ebfce",
+      "size": 2477,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/67e405ead828a223405237122494a026cf9ebfce"
+    },
+    {
+      "path": "scripts/summarize-tests.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3e3b4ba5785cea126b516c017b83c1879aafa4d",
+      "size": 2543,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a3e3b4ba5785cea126b516c017b83c1879aafa4d"
+    },
+    {
+      "path": "scripts/validate-release.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3dc5d819b0c48ed2f0e126121262d6c61112b04f",
+      "size": 1514,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3dc5d819b0c48ed2f0e126121262d6c61112b04f"
+    },
+    {
+      "path": "scripts/winemetalgl-prefix.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed08292015a9774261331b8ace37e6084dc15294",
+      "size": 1091,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ed08292015a9774261331b8ace37e6084dc15294"
+    },
+    {
+      "path": "scripts/x86_64",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "de583eed2d435950966da9850a0e426bd086d2a8",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/de583eed2d435950966da9850a0e426bd086d2a8"
+    },
+    {
+      "path": "scripts/x86_64/MetalSharp-Wine.icon",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8002687940863a86ad236a56db2773bbcc87341f",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/8002687940863a86ad236a56db2773bbcc87341f"
+    },
+    {
+      "path": "scripts/x86_64/MetalSharp-Wine.icon/Assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa2ee27f12bcb190257863d33eef9697b2cad2d5",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/aa2ee27f12bcb190257863d33eef9697b2cad2d5"
+    },
+    {
+      "path": "scripts/x86_64/MetalSharp-Wine.icon/Assets/image-1792764306982.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bda98d1eafa3b82d526245148c8da7da7f3282e9",
+      "size": 767402,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bda98d1eafa3b82d526245148c8da7da7f3282e9"
+    },
+    {
+      "path": "scripts/x86_64/MetalSharp-Wine.icon/icon.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb4edcb7567db06227521a873680c36119a1b2f5",
+      "size": 1030,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/bb4edcb7567db06227521a873680c36119a1b2f5"
+    },
+    {
+      "path": "scripts/x86_64/dxvk.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98789500630842474e76e3af7316f41f5984299f",
+      "size": 73,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/98789500630842474e76e3af7316f41f5984299f"
+    },
+    {
+      "path": "scripts/x86_64/mullion.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddb1411212aa8d6fcc0a35fb8978b5e7de4070e0",
+      "size": 135,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ddb1411212aa8d6fcc0a35fb8978b5e7de4070e0"
+    },
+    {
+      "path": "scripts/x86_64/relocate-macho.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a71503a83e0c5254a64306a009ae6da5ed016824",
+      "size": 7338,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a71503a83e0c5254a64306a009ae6da5ed016824"
+    },
+    {
+      "path": "scripts/x86_64/vkd3d.conf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98789500630842474e76e3af7316f41f5984299f",
+      "size": 73,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/98789500630842474e76e3af7316f41f5984299f"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d64bc7a915e704ceb809c002992cb3a6506bc130",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/d64bc7a915e704ceb809c002992cb3a6506bc130"
+    },
+    {
+      "path": "src/FEX",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "b1462efcc0b8db4ac66876e57343d09a1d249302"
+    },
+    {
+      "path": "src/dxvk-macos",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "a7ed93c450a215fbd96f59d9f6129ef46b92de65"
+    },
+    {
+      "path": "src/linuxhost",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "b1ceb881dc6443da8772fbae3a906204266e21cc"
+    },
+    {
+      "path": "src/mullion",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "39d1e4a40121ddfe4f9fc3793bfc336f4491d5b5"
+    },
+    {
+      "path": "src/vkd3d-proton",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "6a1326c480419701097b4d53b2bed0d0dd3ad4f1"
+    },
+    {
+      "path": "src/wfdxcompat",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "3311bdc851d9a4d085f9bf6fefc71ab9133d1f76"
+    },
+    {
+      "path": "src/wine",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "dd1f6c2f9801327d30fd82f2d55071177824fb99"
+    },
+    {
+      "path": "src/wine-x86_64",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "d678dc3e2984222607287ded7ff45bae53a08748"
+    },
+    {
+      "path": "src/winemetalgl",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "8074a4430aafddaa69d0a8ff4aa41bbe4e7fa504"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bd118f74d59749b799d91708a7785893df925153",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/bd118f74d59749b799d91708a7785893df925153"
+    },
+    {
+      "path": "tests/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eda7340027e294808726b94738620971666e56bc",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/eda7340027e294808726b94738620971666e56bc"
+    },
+    {
+      "path": "tests/src/bench.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29ab2c599661cc48920c85b5e0d64501eca5636d",
+      "size": 5321,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/29ab2c599661cc48920c85b5e0d64501eca5636d"
+    },
+    {
+      "path": "tests/src/cpuident.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be7379900d4ff460c58ddd81ffb4b2a0adf229c0",
+      "size": 4301,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/be7379900d4ff460c58ddd81ffb4b2a0adf229c0"
+    },
+    {
+      "path": "tests/src/d3d11info.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "176ec180170cb875139bea2970bd00dd4db55e75",
+      "size": 2830,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/176ec180170cb875139bea2970bd00dd4db55e75"
+    },
+    {
+      "path": "tests/src/d3d12info.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6fdc6aaa4a7a8ae7556476ca514291af3c9fe103",
+      "size": 5325,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6fdc6aaa4a7a8ae7556476ca514291af3c9fe103"
+    },
+    {
+      "path": "tests/src/d3d9info.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e6c2f52495ecc9481aef9cb46bddc7f60831e6c",
+      "size": 2479,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/0e6c2f52495ecc9481aef9cb46bddc7f60831e6c"
+    },
+    {
+      "path": "tests/src/debugregs.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea91e96f86ea5d4ce5ea418ce28f01394a416341",
+      "size": 4289,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/ea91e96f86ea5d4ce5ea418ce28f01394a416341"
+    },
+    {
+      "path": "tests/src/dfflag.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dbd3b2d8f8e2b7edc5638270dc04f3c6cbd9371",
+      "size": 1061,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6dbd3b2d8f8e2b7edc5638270dc04f3c6cbd9371"
+    },
+    {
+      "path": "tests/src/dotnetinfo.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f216b76bd816ff0645ee2f9cf12901e457d66ead",
+      "size": 483,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f216b76bd816ff0645ee2f9cf12901e457d66ead"
+    },
+    {
+      "path": "tests/src/execfault.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10e1a8d22698f0cdb66bf49615d77f92a2d1be3e",
+      "size": 2903,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/10e1a8d22698f0cdb66bf49615d77f92a2d1be3e"
+    },
+    {
+      "path": "tests/src/fexprobe.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93ff2497a52e06e45fb028380679e19960a9fff7",
+      "size": 21881,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/93ff2497a52e06e45fb028380679e19960a9fff7"
+    },
+    {
+      "path": "tests/src/fontinfo.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b992712cd91a387e48188d637f901c54b5838337",
+      "size": 1954,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/b992712cd91a387e48188d637f901c54b5838337"
+    },
+    {
+      "path": "tests/src/glinfo.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8979aaf3b93688d7e41fc28f064268247a2e69d",
+      "size": 2708,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d8979aaf3b93688d7e41fc28f064268247a2e69d"
+    },
+    {
+      "path": "tests/src/guestsample.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "383cfb78b62ded44a5e8dd7760941d22d7ffa18e",
+      "size": 8507,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/383cfb78b62ded44a5e8dd7760941d22d7ffa18e"
+    },
+    {
+      "path": "tests/src/hello.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86a626deaf369963385cfe27cffcb47f8cb48f8a",
+      "size": 561,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/86a626deaf369963385cfe27cffcb47f8cb48f8a"
+    },
+    {
+      "path": "tests/src/jitfill.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8993db987a2711c0bdd99b61c5dde11fe6cb94cd",
+      "size": 3351,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8993db987a2711c0bdd99b61c5dde11fe6cb94cd"
+    },
+    {
+      "path": "tests/src/jitmt.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be4d8a8629959278c10826fe685ad51e2b7e5534",
+      "size": 265957,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/be4d8a8629959278c10826fe685ad51e2b7e5534"
+    },
+    {
+      "path": "tests/src/kuser.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25d8c1bfbb63692d7c442fb91b5678cca98bc864",
+      "size": 866,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/25d8c1bfbb63692d7c442fb91b5678cca98bc864"
+    },
+    {
+      "path": "tests/src/memdump.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bdd1d0a7de3dead178f198009166a359a2d9d05",
+      "size": 1957,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6bdd1d0a7de3dead178f198009166a359a2d9d05"
+    },
+    {
+      "path": "tests/src/metalfxdisplay.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87e6dd9e54ffd8c4124bd614652f9861070d6643",
+      "size": 3088,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/87e6dd9e54ffd8c4124bd614652f9861070d6643"
+    },
+    {
+      "path": "tests/src/mfdecode.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fba1e970e1baeaef3cc1902d962cf38e96c357c2",
+      "size": 2128,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/fba1e970e1baeaef3cc1902d962cf38e96c357c2"
+    },
+    {
+      "path": "tests/src/monobench.cs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41135b8eb198ae9a65cca76289668f39fff35ffe",
+      "size": 6389,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/41135b8eb198ae9a65cca76289668f39fff35ffe"
+    },
+    {
+      "path": "tests/src/mshtmlinfo.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e75019fc2e90685fbc2b12e89502dc801ce4b8c5",
+      "size": 1380,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/e75019fc2e90685fbc2b12e89502dc801ce4b8c5"
+    },
+    {
+      "path": "tests/src/ngxtest11.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e690c5327f0ac722cc15638a171a82c12e8a46b",
+      "size": 6291,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/6e690c5327f0ac722cc15638a171a82c12e8a46b"
+    },
+    {
+      "path": "tests/src/onethread.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "413b1aa4854864d3da4a0d74e0655ace11207c50",
+      "size": 355,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/413b1aa4854864d3da4a0d74e0655ace11207c50"
+    },
+    {
+      "path": "tests/src/popfault.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c5168622db56dcd726631382e6f20f052a83f90",
+      "size": 1427,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/2c5168622db56dcd726631382e6f20f052a83f90"
+    },
+    {
+      "path": "tests/src/procinfo.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3dc1898ec7ec227116d235355122f7d5cd1bbb8",
+      "size": 654,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d3dc1898ec7ec227116d235355122f7d5cd1bbb8"
+    },
+    {
+      "path": "tests/src/pybench.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "054e0ac791f183003a43c0f134f234dd363d8565",
+      "size": 3068,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/054e0ac791f183003a43c0f134f234dd363d8565"
+    },
+    {
+      "path": "tests/src/seh.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d744446521ca13c16063c28ad865c4d9d071665f",
+      "size": 1678,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d744446521ca13c16063c28ad865c4d9d071665f"
+    },
+    {
+      "path": "tests/src/sleep.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90a21678f34d7c9ed40a97d147f63f844bb1b840",
+      "size": 66,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/90a21678f34d7c9ed40a97d147f63f844bb1b840"
+    },
+    {
+      "path": "tests/src/slprobe.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87ba5f00e7a55d18db92ba771ff9355906e8c52a",
+      "size": 5142,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/87ba5f00e7a55d18db92ba771ff9355906e8c52a"
+    },
+    {
+      "path": "tests/src/slproxy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8083b75a1f8f583588049bdcc158ddd9df91dcbe",
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/trees/8083b75a1f8f583588049bdcc158ddd9df91dcbe"
+    },
+    {
+      "path": "tests/src/slproxy/sl.interposer.def",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f31cb6303e050d9dd9d6a4dc70076485316976a",
+      "size": 17601,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7f31cb6303e050d9dd9d6a4dc70076485316976a"
+    },
+    {
+      "path": "tests/src/slproxy/slproxy.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df89d3a7b7b503d4bbbe9355c8887142fadc628c",
+      "size": 4837,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/df89d3a7b7b503d4bbbe9355c8887142fadc628c"
+    },
+    {
+      "path": "tests/src/slverify.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e0a80da1ecfddb1a1dd7efce3c3f747f5886a5a",
+      "size": 438,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7e0a80da1ecfddb1a1dd7efce3c3f747f5886a5a"
+    },
+    {
+      "path": "tests/src/stackwalk.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80e528605d300c2ae9dab37158cf1cc51a841c71",
+      "size": 2525,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/80e528605d300c2ae9dab37158cf1cc51a841c71"
+    },
+    {
+      "path": "tests/src/suspend.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd8bd4e1cb7ceaa50f40e29c5ae0d99ceaa657c9",
+      "size": 3632,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/dd8bd4e1cb7ceaa50f40e29c5ae0d99ceaa657c9"
+    },
+    {
+      "path": "tests/src/syncbench.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7220023d78f7f08c4969ab9670a2d119bbe7c71a",
+      "size": 2360,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/7220023d78f7f08c4969ab9670a2d119bbe7c71a"
+    },
+    {
+      "path": "tests/src/threadpeek.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d4c9b938cce5be7f8980ab034bfbae23976a033",
+      "size": 5179,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/3d4c9b938cce5be7f8980ab034bfbae23976a033"
+    },
+    {
+      "path": "tests/src/threads.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d9a6e4bcbb928a116c1b0902018570de173bf63",
+      "size": 707,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5d9a6e4bcbb928a116c1b0902018570de173bf63"
+    },
+    {
+      "path": "tests/src/tpburst.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d25e759628b13af8d5de4554fe5d7115de4dbd34",
+      "size": 1179,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/d25e759628b13af8d5de4554fe5d7115de4dbd34"
+    },
+    {
+      "path": "tests/src/tpwait.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c218b6c5795870c0bc5f1d2b7c709cb512e3ce5",
+      "size": 974,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/5c218b6c5795870c0bc5f1d2b7c709cb512e3ce5"
+    },
+    {
+      "path": "tests/src/unwindregs.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5d56daaad6e750ccc51cf32c48e86e2c6fefc2d",
+      "size": 6621,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/f5d56daaad6e750ccc51cf32c48e86e2c6fefc2d"
+    },
+    {
+      "path": "tests/src/vkinfo.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5dce42d18339b8ecfd7094de40a38d84bdefef7",
+      "size": 2055,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/c5dce42d18339b8ecfd7094de40a38d84bdefef7"
+    },
+    {
+      "path": "tests/src/webview2info.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6e356b80d85ba89494f1df77cd85cd02977a94a",
+      "size": 5768,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/a6e356b80d85ba89494f1df77cd85cd02977a94a"
+    },
+    {
+      "path": "tests/src/windowtext.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8601589c8b259a506015a021b8c30fbd94354118",
+      "size": 1290,
+      "url": "https://api.github.com/repos/metalsharp/MetalSharp-Wine/git/blobs/8601589c8b259a506015a021b8c30fbd94354118"
+    }
+  ],
+  "truncated": false
+}

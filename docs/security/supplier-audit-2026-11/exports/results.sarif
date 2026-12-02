@@ -1,0 +1,283 @@
+{
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/os/schemas/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "automationDetails": {
+        "id": "c105ea01-35fc-4d4c-9f9b-295160197de8"
+      },
+      "properties": {
+        "codexSecuritySchemaVersion": "1.0",
+        "codexSecurityTargetKind": "directory_snapshot"
+      },
+      "results": [
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "MetalSharp-Wine-7.0/scripts/build-deps.sh"
+                },
+                "region": {
+                  "endLine": 45,
+                  "startLine": 38
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "MetalSharp-Wine-7.0/scripts/build-deps.sh"
+                },
+                "region": {
+                  "endLine": 69,
+                  "startLine": 64
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "MetalSharp-Wine-7.0/scripts/fetch-addons.sh"
+                },
+                "region": {
+                  "endLine": 33,
+                  "startLine": 23
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "MetalSharp\u2019s release build consumes dependency archives without verifying their bytes\n\nThe v7.0 packaging source accepts any nonempty dependency cache entry or downloads an archive and builds it. It checks Gecko MSI digests while staging separate Gecko archives that do not pass those checks.\n\nSeverity: medium\n\nCategory: Supply chain integrity\n\nWeaknesses: CWE-494\n\nRemediation:\nVerify a reviewed cryptographic digest or origin signature for each exact archive before extraction, including cached archives and the Gecko tar files actually bundled. Record immutable component versions and attested build provenance for release artifacts.\n\nRemediation tests:\n- A changed cache entry and a tarball differing from the approved digest must both fail before extraction.\n- A build from verified archives should produce a component manifest that can be reconciled with the published artifact."
+          },
+          "partialFingerprints": {
+            "codexSecurity/v1": "codex-security/v1:sha256:3e16722d8e4937bf8e6983b733352825d072c14db6e548b61ebbafbae497000a"
+          },
+          "properties": {
+            "category": "Supply-chain integrity",
+            "confidence": "high",
+            "findingId": "csf_d49f64dd8604b04cde32dc64",
+            "occurrenceId": "occ_288565eab363f0819dc23636",
+            "severity": "medium"
+          },
+          "ruleId": "metalsharp.release-input-integrity",
+          "ruleIndex": 0
+        },
+        {
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 5348,
+                  "startLine": 5348
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 1697,
+                  "startLine": 1695
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 1247,
+                  "startLine": 1241
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 208,
+                  "startLine": 205
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 9597,
+                  "startLine": 9587
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Quiet Winetricks installation accepts fresh downloads that fail SHA-256 verification\n\nThe pinned Winetricks script can still consume a substituted downstream installer. In the actual quiet CLI configuration, its SHA-256 mismatch prompt continues without input.\n\nSeverity: high\n\nCategory: Supply chain integrity\n\nWeaknesses: CWE-354\n\nRemediation:\nRequire a fail-closed checksum gate for all MTGO-reachable payloads before extraction or execution. Use a reviewed offline dependency cache with network fallback disabled or a vetted integration that makes checksum mismatches fatal.\n\nRemediation tests:\n- A changed file must stop before the recipe opens or launches it, even in unattended mode.\n- A matching package must remain usable."
+          },
+          "partialFingerprints": {
+            "codexSecurity/v1": "codex-security/v1:sha256:a450904df2224233f4bb89bf1125d26f6329b41605478a539de12339e2d01eea"
+          },
+          "properties": {
+            "category": "Supply-chain integrity",
+            "confidence": "high",
+            "findingId": "csf_e511af2808a1f0344e694571",
+            "occurrenceId": "occ_551c9131e8814cf8a3330eed",
+            "severity": "high"
+          },
+          "ruleId": "winetricks.unattended-checksum-failure",
+          "ruleIndex": 2
+        },
+        {
+          "level": "warning",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 4991,
+                  "startLine": 4991
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 3106,
+                  "startLine": 3102
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 1435,
+                  "startLine": 1435
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "winetricks"
+                },
+                "region": {
+                  "endLine": 1462,
+                  "startLine": 1459
+                }
+              }
+            }
+          ],
+          "message": {
+            "text": "Existing Winetricks auto-update settings can replace and execute the pinned script\n\nWinetricks can bypass the installer's script pin after first execution. When an existing user preference enables auto-update, the normal startup version check can replace the verified script with unverified branch content.\n\nSeverity: medium\n\nCategory: Supply chain integrity\n\nWeaknesses: CWE-494\n\nRemediation:\nDisable Winetricks self-updates and the latest-version check for every MTGO invocation. Use a dedicated Winetricks configuration and postinstall directory to avoid inherited hooks.\n\nRemediation tests:\n- A destination with existing auto-update opt-in must not issue a replacement-script request or change the verified script."
+          },
+          "partialFingerprints": {
+            "codexSecurity/v1": "codex-security/v1:sha256:144ddf0ae6f3f5af4128802cb42c8749dc01ce42e2bf23ef56c12cf8e9bc9c12"
+          },
+          "properties": {
+            "category": "Supply-chain integrity",
+            "confidence": "high",
+            "findingId": "csf_b0bf763606a37a0d39510133",
+            "occurrenceId": "occ_f42bc1a93a2a59acc4a613a0",
+            "severity": "medium"
+          },
+          "ruleId": "winetricks.mutable-auto-update",
+          "ruleIndex": 1
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "Codex Security",
+          "rules": [
+            {
+              "fullDescription": {
+                "text": "Metalsharp: Release input integrity. Categories: Supply chain integrity. Weaknesses: CWE-494."
+              },
+              "help": {
+                "markdown": "Metalsharp: Release input integrity. Categories: Supply chain integrity. Weaknesses: CWE-494.\n\n## Remediation\n\nVerify a reviewed cryptographic digest or origin signature for each exact archive before extraction, including cached archives and the Gecko tar files actually bundled. Record immutable component versions and attested build provenance for release artifacts.",
+                "text": "Metalsharp: Release input integrity. Categories: Supply chain integrity. Weaknesses: CWE-494.\n\nRemediation:\n\nVerify a reviewed cryptographic digest or origin signature for each exact archive before extraction, including cached archives and the Gecko tar files actually bundled. Record immutable component versions and attested build provenance for release artifacts."
+              },
+              "id": "metalsharp.release-input-integrity",
+              "name": "Metalsharp: Release input integrity",
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "Supply-chain integrity",
+                  "external/cwe/cwe-494",
+                  "security"
+                ]
+              },
+              "shortDescription": {
+                "text": "Metalsharp: Release input integrity"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "Winetricks: Mutable auto update. Categories: Supply chain integrity. Weaknesses: CWE-494."
+              },
+              "help": {
+                "markdown": "Winetricks: Mutable auto update. Categories: Supply chain integrity. Weaknesses: CWE-494.\n\n## Remediation\n\nDisable Winetricks self-updates and the latest-version check for every MTGO invocation. Use a dedicated Winetricks configuration and postinstall directory to avoid inherited hooks.",
+                "text": "Winetricks: Mutable auto update. Categories: Supply chain integrity. Weaknesses: CWE-494.\n\nRemediation:\n\nDisable Winetricks self-updates and the latest-version check for every MTGO invocation. Use a dedicated Winetricks configuration and postinstall directory to avoid inherited hooks."
+              },
+              "id": "winetricks.mutable-auto-update",
+              "name": "Winetricks: Mutable auto update",
+              "properties": {
+                "security-severity": "5.0",
+                "tags": [
+                  "Supply-chain integrity",
+                  "external/cwe/cwe-494",
+                  "security"
+                ]
+              },
+              "shortDescription": {
+                "text": "Winetricks: Mutable auto update"
+              }
+            },
+            {
+              "fullDescription": {
+                "text": "Winetricks: Unattended checksum failure. Categories: Supply chain integrity. Weaknesses: CWE-354."
+              },
+              "help": {
+                "markdown": "Winetricks: Unattended checksum failure. Categories: Supply chain integrity. Weaknesses: CWE-354.\n\n## Remediation\n\nRequire a fail-closed checksum gate for all MTGO-reachable payloads before extraction or execution. Use a reviewed offline dependency cache with network fallback disabled or a vetted integration that makes checksum mismatches fatal.",
+                "text": "Winetricks: Unattended checksum failure. Categories: Supply chain integrity. Weaknesses: CWE-354.\n\nRemediation:\n\nRequire a fail-closed checksum gate for all MTGO-reachable payloads before extraction or execution. Use a reviewed offline dependency cache with network fallback disabled or a vetted integration that makes checksum mismatches fatal."
+              },
+              "id": "winetricks.unattended-checksum-failure",
+              "name": "Winetricks: Unattended checksum failure",
+              "properties": {
+                "security-severity": "8.0",
+                "tags": [
+                  "Supply-chain integrity",
+                  "external/cwe/cwe-354",
+                  "security"
+                ]
+              },
+              "shortDescription": {
+                "text": "Winetricks: Unattended checksum failure"
+              }
+            }
+          ],
+          "version": "0.1.33"
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}

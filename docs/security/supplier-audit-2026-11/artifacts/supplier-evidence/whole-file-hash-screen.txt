@@ -1,0 +1,9 @@
+ClamAV definitions version 28187, verified by FreshClam on 2026-11-18.
+Computed MD5, SHA-1 and SHA-256 for the 5,582 extracted MetalSharp Wine regular files, 1,034 signed-manifest Daybreak payloads, 13 Winetricks downloads, the pinned Winetricks script, and four Microsoft ClickOnce repair files. Matching used the whole-file hash fields in the CVD and CLD malware signature tables.
+
+Hashed files: 6634
+Signature tables: main.hdb, main.hsb, daily.hsb, daily.hdu, daily.hsu, daily.hdb
+Whole-file malware hash entries: 542032
+Matches: 0
+
+This comparison covers known exact whole-file hashes. It does not measure emulation, normalized signatures, memory behavior, or nested archive members.

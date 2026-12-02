@@ -1,0 +1,528 @@
+{
+  "documentType": "codex-security.findings",
+  "findings": [
+    {
+      "attackPath": {
+        "dataflow": {
+          "evidenceRefs": [
+            "wt-quiet",
+            "wt-download-check",
+            "wt-prompt",
+            "wt-auto-yes",
+            "wt-dotnet"
+          ],
+          "outcome": "The mismatched dependency is consumed with the user's deployment authority.",
+          "sink": "Windows installer execution under Wine or host CAB parser",
+          "source": "Fresh Winetricks package response"
+        },
+        "evidenceRefs": [
+          "wt-quiet",
+          "wt-download-check",
+          "wt-prompt",
+          "wt-auto-yes",
+          "wt-dotnet"
+        ],
+        "reachability": {
+          "attacker": "Actor able to control one of the dependency download responses",
+          "outcome": "The mismatched dependency is consumed with the user's deployment authority.",
+          "summary": "A downstream source or delivery compromise could change bytes consumed during a normal install. Startup and interactive approval are unnecessary once the .NET or fonts step reaches the unattended mismatch path."
+        },
+        "summary": "A downstream source or delivery compromise could change bytes consumed during a normal install. Startup and interactive approval are unnecessary once the .NET or fonts step reaches the unattended mismatch path."
+      },
+      "codeEvidence": [
+        {
+          "code": "        -q|--unattended) winetricks_set_unattended 1 ;;",
+          "endLine": 5348,
+          "explanation": "The installer passes `-q`, which sets unattended behavior through this option.",
+          "id": "wt-quiet",
+          "label": "Unattended option",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "entrypoint",
+          "startLine": 5348
+        },
+        {
+          "code": "    if test \"${_W_sum}\" && test ! \"${checksum_ok}\"; then\n        w_verify_shasum \"${_W_sum}\" \"${_W_cache}/${_W_file}\"\n    fi",
+          "endLine": 1697,
+          "explanation": "Successful download paths pass the newly fetched file to the shared checksum verifier.",
+          "id": "wt-download-check",
+          "label": "Downloaded payload verification",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "propagation",
+          "startLine": 1695
+        },
+        {
+          "code": "    w_get_sha256sum \"${_W_vs_file}\"\n    if [ \"${_W_gotsha256sum}\"x != \"${_W_vs_wantsum}\"x ] ; then\n        if [ \"${WINETRICKS_FORCE}\" = 1 ]; then\n            w_warn \"sha256sum mismatch! However --force was used, so trying anyway. Caveat emptor.\"\n        else\n            w_askpermission \"SHA256 mismatch!\\n\\nURL: ${_W_url}\\nDownloaded: ${_W_gotsha256sum}\\nExpected: ${_W_vs_wantsum}\\n\\nThis is often the result of an updated package such as vcrun2019.\\nIf you are willing to accept the risk, you can bypass this check.\\nAlternatively, you may use the --force option to ignore this check entirely.\\n\\nContinue anyway?\"\n        fi",
+          "endLine": 1247,
+          "explanation": "The integrity failure goes through the general continuation prompt instead of a mandatory error.",
+          "id": "wt-prompt",
+          "label": "SHA-256 mismatch prompts to continue",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "root_control",
+          "startLine": 1241
+        },
+        {
+          "code": "        none)\n            if [ -n \"${_W_timeout}\" ]; then\n                # -t / TMOUT don't seem to be portable, so just assume yes in unattended mode\n                w_info \"Unattended mode, not prompting for confirmation\"",
+          "endLine": 208,
+          "explanation": "In the non-GUI CLI case, an unattended prompt logs progress and continues.",
+          "id": "wt-auto-yes",
+          "label": "Unattended CLI accepts prompts",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "root_control",
+          "startLine": 205
+        },
+        {
+          "code": "    # Official version. See https://dotnet.microsoft.com/download/dotnet-framework/net48\n    w_download https://download.visualstudio.microsoft.com/download/pr/7afca223-55d2-470a-8edc-6a1739ae3252/abd170b4b0ec15ad0222a809b761a036/ndp48-x86-x64-allos-enu.exe 95889d6de3f2070c07790ad6cf2000d33d9a1bdfc6a381725ab82ab1c314fd53\n\n    w_call remove_mono internal\n\n    w_call dotnet40\n    w_set_winver win7\n\n    w_try_cd \"${W_CACHE}/${W_PACKAGE}\"\n\n    WINEDLLOVERRIDES=fusion=b w_try_ms_installer \"${WINE}\" \"${file1}\" ${W_OPT_UNATTENDED:+/sfxlang:1027 /q /norestart}",
+          "endLine": 9597,
+          "explanation": "The installer path downloads and uses the .NET 4.8 executable inside Wine, with no independent check before invocation.",
+          "id": "wt-dotnet",
+          "label": "Download and run .NET",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "sink",
+          "startLine": 9587
+        }
+      ],
+      "confidence": {
+        "level": "high",
+        "rationale": "Two independent reviewers and the parent traced the same CLI option, mismatch handler, continuation prompt and caller."
+      },
+      "findingId": "csf_e511af2808a1f0344e694571",
+      "fingerprints": {
+        "algorithm": "codex-security/v1",
+        "primary": "codex-security/v1:sha256:a450904df2224233f4bb89bf1125d26f6329b41605478a539de12339e2d01eea"
+      },
+      "identity": {
+        "anchor": "winetricks-payload-unattended-integrity"
+      },
+      "locations": [
+        {
+          "endLine": 5348,
+          "path": "winetricks",
+          "startLine": 5348
+        },
+        {
+          "endLine": 1697,
+          "path": "winetricks",
+          "startLine": 1695
+        },
+        {
+          "endLine": 1247,
+          "path": "winetricks",
+          "startLine": 1241
+        },
+        {
+          "endLine": 208,
+          "path": "winetricks",
+          "startLine": 205
+        },
+        {
+          "endLine": 9597,
+          "path": "winetricks",
+          "startLine": 9587
+        }
+      ],
+      "occurrenceId": "occ_551c9131e8814cf8a3330eed",
+      "provenance": {
+        "candidateId": "winetricks-payload-unattended-integrity",
+        "originalCandidates": [
+          {
+            "counterEvidence": "Primary URLs use HTTPS and normally contain official payloads. MTGO's SHA-256 repair check runs after Winetricks.",
+            "cwe_ids": [
+              "CWE-354"
+            ],
+            "sourceEvidence": "winetricks:193\u2013214,1236\u20131262,1695\u20131697,9115\u20139124,9588\u20139597,5348,5373",
+            "title": "Quiet Winetricks installation can accept fresh payloads that fail SHA-256 verification"
+          },
+          {
+            "counterEvidence": "Primary URLs use HTTPS and normally contain official payloads. MTGO's SHA-256 repair check runs after Winetricks.",
+            "cwe_ids": [
+              "CWE-354"
+            ],
+            "sourceEvidence": "winetricks:193\u2013214,1236\u20131262,1695\u20131697,9115\u20139124,9588\u20139597,5348,5373",
+            "title": "Quiet Winetricks installation can accept fresh payloads that fail SHA-256 verification"
+          }
+        ],
+        "source": "local_plugin"
+      },
+      "remediation": "Require a fail-closed checksum gate for all MTGO-reachable payloads before extraction or execution. Use a reviewed offline dependency cache with network fallback disabled or a vetted integration that makes checksum mismatches fatal.",
+      "remediationTests": [
+        "A changed file must stop before the recipe opens or launches it, even in unattended mode.",
+        "A matching package must remain usable."
+      ],
+      "rootCause": {
+        "evidenceRefs": [
+          "wt-quiet",
+          "wt-download-check",
+          "wt-prompt",
+          "wt-auto-yes",
+          "wt-dotnet"
+        ],
+        "summary": "Fresh downloads pass through `w_verify_sha256sum`. That routine routes a mismatch to `w_askpermission`, whose unattended non-GUI path assumes yes. The calling recipe then opens a font payload or runs a .NET executable."
+      },
+      "ruleId": "winetricks.unattended-checksum-failure",
+      "severity": {
+        "level": "high",
+        "rationale": "The actual installer uses unattended mode for fonts and .NET. An attacker who can replace a response could reach an execution or native archive-parsing boundary. HTTPS constrains ordinary on-path tampering."
+      },
+      "summary": "The pinned Winetricks script can still consume a substituted downstream installer. In the actual quiet CLI configuration, its SHA-256 mismatch prompt continues without input.",
+      "taxonomy": {
+        "category": "Supply-chain integrity",
+        "cwe": [
+          "CWE-354"
+        ]
+      },
+      "title": "Quiet Winetricks installation accepts fresh downloads that fail SHA-256 verification",
+      "validation": {
+        "counterEvidence": [
+          "The primary URLs use HTTPS.",
+          "All 13 audited primary payloads matched the hashes in the pinned source."
+        ],
+        "evidenceRefs": [
+          "wt-quiet",
+          "wt-download-check",
+          "wt-prompt",
+          "wt-auto-yes",
+          "wt-dotnet"
+        ],
+        "limitations": [
+          "This is a source-validated broken control. No substituted download was supplied or executed."
+        ],
+        "method": "Static source trace",
+        "summary": "The installer invokes `-q` for the four fixed verbs and Winetricks defaults to non-GUI mode. The fresh-download check leads to a continuation on mismatch. MTGO's separate extraction hashes are checked after the .NET verb has run."
+      }
+    },
+    {
+      "attackPath": {
+        "dataflow": {
+          "evidenceRefs": [
+            "wt-version-call",
+            "wt-update-optin",
+            "wt-update-url",
+            "wt-update-exec"
+          ],
+          "outcome": "The replacement runs without satisfying the installer pin.",
+          "sink": "Execution of the replacement host shell script",
+          "source": "Upstream version metadata and branch source"
+        },
+        "evidenceRefs": [
+          "wt-version-call",
+          "wt-update-optin",
+          "wt-update-url",
+          "wt-update-exec"
+        ],
+        "reachability": {
+          "attacker": "Actor able to affect the named upstream update branch or its delivery",
+          "outcome": "The replacement runs without satisfying the installer pin.",
+          "summary": "On a Mac with existing Winetricks auto-update enabled, a version change could cause ordinary MTGO setup to run a mutable script outside the installer's verified revision."
+        },
+        "summary": "On a Mac with existing Winetricks auto-update enabled, a version change could cause ordinary MTGO setup to run a mutable script outside the installer's verified revision."
+      },
+      "codeEvidence": [
+        {
+          "code": "    winetricks_latest_version_check",
+          "endLine": 4991,
+          "explanation": "Normal Winetricks initialization enters the version-check path.",
+          "id": "wt-version-call",
+          "label": "Ordinary startup checks the upstream version",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "entrypoint",
+          "startLine": 4991
+        },
+        {
+          "code": "        if [ -f \"${WINETRICKS_CONFIG}/enable-auto-update\" ] ; then\n            w_info \"You are running winetricks-${WINETRICKS_VERSION}.\"\n            w_info \"New upstream release winetricks-${latest_version} is available.\"\n            w_info \"auto-update enabled: running winetricks_selfupdate\"\n            winetricks_selfupdate",
+          "endLine": 3106,
+          "explanation": "An existing auto-update marker causes the path to update when a different release is observed.",
+          "id": "wt-update-optin",
+          "label": "Preference triggers self-update",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "propagation",
+          "startLine": 3102
+        },
+        {
+          "code": "    w_download_to \"${_W_tmpdir}\" https://raw.githubusercontent.com/Winetricks/winetricks/master/src/winetricks \"\" \"${_W_filename}\"",
+          "endLine": 1435,
+          "explanation": "The self-updater takes the script from a mutable upstream branch and supplies an empty checksum.",
+          "id": "wt-update-url",
+          "label": "Unpinned replacement script",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "root_control",
+          "startLine": 1435
+        },
+        {
+          "code": "    w_try mv \"${_W_update_file}\" \"$0\"\n    w_try chmod +x \"$0\"\n\n    w_warn \"Update finished! The current version is $($0 -V). Use 'winetricks --update-rollback' to return to the previous version.\"",
+          "endLine": 1462,
+          "explanation": "The downloaded replacement overwrites the verified path and is immediately invoked for its version.",
+          "id": "wt-update-exec",
+          "label": "Overwrite and execute replacement",
+          "language": "bash",
+          "path": "winetricks",
+          "role": "sink",
+          "startLine": 1459
+        }
+      ],
+      "confidence": {
+        "level": "high",
+        "rationale": "The ordinary initialization and config check lead directly to an unpinned download and execution of the updated path."
+      },
+      "findingId": "csf_b0bf763606a37a0d39510133",
+      "fingerprints": {
+        "algorithm": "codex-security/v1",
+        "primary": "codex-security/v1:sha256:144ddf0ae6f3f5af4128802cb42c8749dc01ce42e2bf23ef56c12cf8e9bc9c12"
+      },
+      "identity": {
+        "anchor": "winetricks-auto-update-pin-bypass"
+      },
+      "locations": [
+        {
+          "endLine": 4991,
+          "path": "winetricks",
+          "startLine": 4991
+        },
+        {
+          "endLine": 3106,
+          "path": "winetricks",
+          "startLine": 3102
+        },
+        {
+          "endLine": 1435,
+          "path": "winetricks",
+          "startLine": 1435
+        },
+        {
+          "endLine": 1462,
+          "path": "winetricks",
+          "startLine": 1459
+        }
+      ],
+      "occurrenceId": "occ_f42bc1a93a2a59acc4a613a0",
+      "provenance": {
+        "candidateId": "winetricks-auto-update-pin-bypass",
+        "originalCandidates": [
+          {
+            "counterEvidence": "Requires an existing enable-auto-update preference and different upstream version. Not default on a clean profile.",
+            "cwe_ids": [
+              "CWE-494"
+            ],
+            "sourceEvidence": "winetricks:1424\u20131462,3073\u20133106,4927\u20134950,4991",
+            "title": "Winetricks can replace and execute the pinned script when inherited auto-update is enabled"
+          },
+          {
+            "counterEvidence": "Requires an existing enable-auto-update preference and different upstream version. Not default on a clean profile.",
+            "cwe_ids": [
+              "CWE-494"
+            ],
+            "sourceEvidence": "winetricks:1424\u20131462,3073\u20133106,4927\u20134950,4991",
+            "title": "Winetricks can replace and execute the pinned script when inherited auto-update is enabled"
+          }
+        ],
+        "source": "local_plugin"
+      },
+      "remediation": "Disable Winetricks self-updates and the latest-version check for every MTGO invocation. Use a dedicated Winetricks configuration and postinstall directory to avoid inherited hooks.",
+      "remediationTests": [
+        "A destination with existing auto-update opt-in must not issue a replacement-script request or change the verified script."
+      ],
+      "rootCause": {
+        "evidenceRefs": [
+          "wt-version-call",
+          "wt-update-optin",
+          "wt-update-url",
+          "wt-update-exec"
+        ],
+        "summary": "Startup invokes `winetricks_latest_version_check`. The auto-update branch accepts different-version metadata, and `winetricks_selfupdate` downloads the moving `master` script with no checksum, overwrites itself and invokes the replacement."
+      },
+      "ruleId": "winetricks.mutable-auto-update",
+      "severity": {
+        "level": "medium",
+        "rationale": "The replacement is host shell code, but reaching the path requires inherited auto-update opt-in and a different published version."
+      },
+      "summary": "Winetricks can bypass the installer's script pin after first execution. When an existing user preference enables auto-update, the normal startup version check can replace the verified script with unverified branch content.",
+      "taxonomy": {
+        "category": "Supply-chain integrity",
+        "cwe": [
+          "CWE-494"
+        ]
+      },
+      "title": "Existing Winetricks auto-update settings can replace and execute the pinned script",
+      "validation": {
+        "counterEvidence": [
+          "A clean profile does not enable auto-update by default.",
+          "Updates normally use the upstream GitHub HTTPS endpoint."
+        ],
+        "evidenceRefs": [
+          "wt-version-call",
+          "wt-update-optin",
+          "wt-update-url",
+          "wt-update-exec"
+        ],
+        "limitations": [
+          "No user preference was changed and no live self-update was invoked."
+        ],
+        "method": "Static source trace",
+        "summary": "The MTGO invocation does not isolate or disable the version-check setting. Source paths show the preference gate and immediate execution of the downloaded script."
+      }
+    },
+    {
+      "attackPath": {
+        "dataflow": {
+          "evidenceRefs": [
+            "ms-fetch",
+            "ms-build",
+            "ms-gecko"
+          ],
+          "outcome": "Unchecked code can be incorporated into a future release package.",
+          "sink": "Build script execution or distribution in the signed Wine package",
+          "source": "Third-party dependency archive or supplier build cache"
+        },
+        "evidenceRefs": [
+          "ms-fetch",
+          "ms-build",
+          "ms-gecko"
+        ],
+        "reachability": {
+          "attacker": "Actor able to modify a build dependency response or its cache",
+          "outcome": "Unchecked code can be incorporated into a future release package.",
+          "summary": "A compromised third-party release host or contaminated build cache can introduce unchecked bytes into a future supplier build."
+        },
+        "summary": "A compromised third-party release host or contaminated build cache can introduce unchecked bytes into a future supplier build."
+      },
+      "codeEvidence": [
+        {
+          "code": "fetch() {  # fetch <pkg> -> sets S to the extracted source dir\n  local f=$DL/$1-${URL[$1]:t}\n  [[ -s $f ]] || curl -fL --retry 3 -o $f ${URL[$1]}\n  rm -rf $SRC/$1 && mkdir -p $SRC/$1 && tar -xf $f -C $SRC/$1\n  S=$(echo $SRC/$1/*(/[1]))\n  B=$BLD/$1; rm -rf $B; mkdir -p $B\n}\nac() { (cd $B && $S/configure --prefix=$PREFIX --disable-dependency-tracking \"$@\" && make -j$JOBS && make install) }",
+          "endLine": 45,
+          "explanation": "The build extracts an archive from a third-party host or a nonempty local cache without checking a digest or signature. The result can supply configure code.",
+          "id": "ms-fetch",
+          "label": "Accept non-empty cache or download archive",
+          "language": "bash",
+          "path": "MetalSharp-Wine-7.0/scripts/build-deps.sh",
+          "role": "root_control",
+          "startLine": 38
+        },
+        {
+          "code": "build() {\n  [[ $1 == syspc ]] && { syspc; return; }\n  fetch $1\n  case $1 in\n    libpng)   ac --disable-static ;;\n    freetype) ac --disable-static --with-png=yes --with-zlib=yes --with-bzip2=yes --with-harfbuzz=no --with-brotli=no ;;",
+          "endLine": 69,
+          "explanation": "The arm64 dependency build dispatches fetched archives to their package-specific build steps.",
+          "id": "ms-build",
+          "label": "Build consumes fetched content",
+          "language": "bash",
+          "path": "MetalSharp-Wine-7.0/scripts/build-deps.sh",
+          "role": "sink",
+          "startLine": 64
+        },
+        {
+          "code": "for a in x86 x86_64; do\n  fetch https://dl.winehq.org/wine/wine-gecko/$GECKO wine-gecko-$GECKO-$a.tar.xz\n  fetch https://dl.winehq.org/wine/wine-gecko/$GECKO wine-gecko-$GECKO-$a.msi\ndone\ncheck wine-gecko-$GECKO-x86.msi 26cecc47706b091908f7f814bddb074c61beb8063318e9efc5a7f789857793d6\ncheck wine-gecko-$GECKO-x86_64.msi e590b7d988a32d6aa4cf1d8aa3aa3d33766fdd4cf4c89c2dcc2095ecb28d066f\n\nS=$ROOT/install/share/wine\nrm -rf $S/mono $S/gecko; mkdir -p $S/mono $S/gecko\ntar -xf $D/wine-mono-$MONO-arm64.tar.xz -C $S/mono\nfor a in x86 x86_64; do tar -xf $D/wine-gecko-$GECKO-$a.tar.xz -C $S/gecko; done",
+          "endLine": 33,
+          "explanation": "The only Gecko digest checks apply to MSI files. The release stages the separately fetched, unchecked Gecko tar contents.",
+          "id": "ms-gecko",
+          "label": "Hash MSI and extract the separate tar archive",
+          "language": "bash",
+          "path": "MetalSharp-Wine-7.0/scripts/fetch-addons.sh",
+          "role": "root_control",
+          "startLine": 23
+        }
+      ],
+      "confidence": {
+        "level": "high",
+        "rationale": "The build helper executes or stages input derived from unverified archives. The separate Gecko download and checks show a mismatch between the files hashed and the files consumed."
+      },
+      "findingId": "csf_d49f64dd8604b04cde32dc64",
+      "fingerprints": {
+        "algorithm": "codex-security/v1",
+        "primary": "codex-security/v1:sha256:3e16722d8e4937bf8e6983b733352825d072c14db6e548b61ebbafbae497000a"
+      },
+      "identity": {
+        "anchor": "metalsharp-unverified-build-inputs"
+      },
+      "locations": [
+        {
+          "endLine": 45,
+          "path": "MetalSharp-Wine-7.0/scripts/build-deps.sh",
+          "startLine": 38
+        },
+        {
+          "endLine": 69,
+          "path": "MetalSharp-Wine-7.0/scripts/build-deps.sh",
+          "startLine": 64
+        },
+        {
+          "endLine": 33,
+          "path": "MetalSharp-Wine-7.0/scripts/fetch-addons.sh",
+          "startLine": 23
+        }
+      ],
+      "occurrenceId": "occ_288565eab363f0819dc23636",
+      "provenance": {
+        "candidateId": "metalsharp-unverified-build-inputs",
+        "originalCandidates": [
+          {
+            "counterEvidence": "Pinned release ZIP digest and Apple signature protect consumer repeatability and signer identity. Mono archive and Gecko MSI hashes are checked. Those controls do not attest the other inputs.",
+            "cwe_ids": [
+              "CWE-494"
+            ],
+            "sourceEvidence": "build-deps.sh:38\u201353,64\u201366; fetch-addons.sh:23\u201333; build-all.sh:5\u201313; package.sh:11\u201317",
+            "title": "MetalSharp\u2019s release build extracts and consumes dependency archives without checking their bytes"
+          },
+          {
+            "counterEvidence": "Pinned release ZIP digest and Apple signature protect consumer repeatability and signer identity. Mono archive and Gecko MSI hashes are checked. Those controls do not attest the other inputs.",
+            "cwe_ids": [
+              "CWE-494"
+            ],
+            "sourceEvidence": "build-deps.sh:38\u201353,64\u201366; fetch-addons.sh:23\u201333; build-all.sh:5\u201313; package.sh:11\u201317",
+            "title": "MetalSharp\u2019s release build extracts and consumes dependency archives without checking their bytes"
+          }
+        ],
+        "source": "local_plugin"
+      },
+      "remediation": "Verify a reviewed cryptographic digest or origin signature for each exact archive before extraction, including cached archives and the Gecko tar files actually bundled. Record immutable component versions and attested build provenance for release artifacts.",
+      "remediationTests": [
+        "A changed cache entry and a tarball differing from the approved digest must both fail before extraction.",
+        "A build from verified archives should produce a component manifest that can be reconciled with the published artifact."
+      ],
+      "rootCause": {
+        "evidenceRefs": [
+          "ms-fetch",
+          "ms-build",
+          "ms-gecko"
+        ],
+        "summary": "`build-deps.sh` uses a nonempty file or a network result as a build input and dispatches it to configure or build tooling. `fetch-addons.sh` verifies the MSI representations but extracts separate `.tar.xz` inputs."
+      },
+      "ruleId": "metalsharp.release-input-integrity",
+      "severity": {
+        "level": "medium",
+        "rationale": "The build inputs can affect code that is later distributed as signed. The upstream build or a dependency source must be influenced. The installer\u2019s pin protects against replacing the already-reviewed release with a different ZIP."
+      },
+      "summary": "The v7.0 packaging source accepts any nonempty dependency cache entry or downloads an archive and builds it. It checks Gecko MSI digests while staging separate Gecko archives that do not pass those checks.",
+      "taxonomy": {
+        "category": "Supply-chain integrity",
+        "cwe": [
+          "CWE-494"
+        ]
+      },
+      "title": "MetalSharp\u2019s release build consumes dependency archives without verifying their bytes",
+      "validation": {
+        "counterEvidence": [
+          "The shipping ZIP was verified against its pinned digest and Developer ID. The Mono archive and Gecko MSI files do have hash checks.",
+          "No observed infection or modified dependency input was established."
+        ],
+        "evidenceRefs": [
+          "ms-fetch",
+          "ms-build",
+          "ms-gecko"
+        ],
+        "limitations": [
+          "The published build execution and exact cache inputs could not be reconstructed from the tag archive."
+        ],
+        "method": "Static source trace",
+        "summary": "The referenced build chain uses the host dependency builder and packages the resulting artifacts. Gecko archive extraction populates the installed resources. The release's Apple signature authenticates the shipped bundle, without authenticating those build inputs individually."
+      }
+    }
+  ],
+  "scanId": "c105ea01-35fc-4d4c-9f9b-295160197de8",
+  "schemaVersion": "1.0"
+}

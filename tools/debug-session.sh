@@ -7,7 +7,7 @@ export WINEPREFIX="$HOME/.wine-mtgo-arm64"
 W="${W:-$HOME/Applications/MetalSharp-Wine.app/Contents/MacOS/wine}"
 WS="$(dirname "$W")/wineserver"
 D="$HOME/.mtgo-arm64/debug/$(date +%Y%m%d-%H%M%S)"
-URL=http://mtgo.patch.daybreakgames.com/patch/mtg/live/client/MTGO.application
+readonly URL=https://mtgo.patch.daybreakgames.com/patch/mtg/live/client/MTGO.application
 mkdir -p "$D"
 
 stamp() {  # prefix each line with epoch seconds

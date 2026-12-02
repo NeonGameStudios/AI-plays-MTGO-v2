@@ -1,0 +1,78 @@
+{
+  "documentType": "codex-security.scan-manifest",
+  "scan": {
+    "artifacts": [
+      {
+        "mediaType": "application/json",
+        "path": "findings.json",
+        "sha256": "cf317e5c2eb05e8990648d210c5235f384a4d6886ec3cdf013a4b80c45da5a18"
+      }
+    ],
+    "completedAt": "2026-11-18T21:08:20.922109Z",
+    "findingsRef": "findings.json",
+    "id": "c105ea01-35fc-4d4c-9f9b-295160197de8",
+    "mode": "repository",
+    "preservedCheckpointHeads": {
+      ".": "checkpoint-heads/6a2045b36f10850a653a9e1900eae68fdf23c60a72bf31c62fe846573bc4fb3c.json"
+    },
+    "preservedSources": {
+      "checkpoint-heads/6a2045b36f10850a653a9e1900eae68fdf23c60a72bf31c62fe846573bc4fb3c.json": "6a2045b36f10850a653a9e1900eae68fdf23c60a72bf31c62fe846573bc4fb3c",
+      "checkpoints/1c8ceb115f35f300dc63b683fdf9736e554fc7563754a80e27f7236fabb7523d.json": "1c8ceb115f35f300dc63b683fdf9736e554fc7563754a80e27f7236fabb7523d",
+      "checkpoints/368a7980a4f0b64694591f2e945e19dbb81ec56644a67561b8a2af244bd7404b.json": "368a7980a4f0b64694591f2e945e19dbb81ec56644a67561b8a2af244bd7404b",
+      "checkpoints/3836854405621519b40261c8a0f810fd9b00050382ba48b39dec29dae60b8d6a.json": "3836854405621519b40261c8a0f810fd9b00050382ba48b39dec29dae60b8d6a",
+      "checkpoints/5fc043424420822c727abc01fd321d0749913953dbff2c02affa90922caadd94.json": "a7d7be9c7dedc11cf4b732babef4b25907fc50a7d7765823c42eee9c4a194617",
+      "checkpoints/b4ae907edef398815a09539fbe2aee042038ef48b62930e4c3217897f04812b8.json": "d9cd225d2d64fcf59c5c4b7039568dfca9fcf4f85f5cbc101adb68c6a5a3ce8e",
+      "checkpoints/bfc47b60ef5303387e5c54de67f026b87b2267b3b72dbdf1d9fb8f06093e0384.json": "2e138a4521a3f6b67dc9529abb3e764ec70b78d83a00bd7247cf3f46555fbb84",
+      "checkpoints/cb6c8e42425e86ddc43a443ed14a923ef371e7b3ae9db42460ae52b681a6eea1.json": "cb6c8e42425e86ddc43a443ed14a923ef371e7b3ae9db42460ae52b681a6eea1",
+      "source-order/9b4e8ced82d83f0c9234c41741eeb09d02d1cf639a672e65cd63e4d27fe691f4.json": "9b4e8ced82d83f0c9234c41741eeb09d02d1cf639a672e65cd63e4d27fe691f4"
+    },
+    "producer": {
+      "name": "codex-security-plugin",
+      "version": "0.1.33"
+    },
+    "review": {
+      "excludedPaths": [
+        "Unused Winetricks verbs and optional payloads",
+        "Complete upstream Wine, FEX and proprietary source review and source-to-binary reproduction",
+        "Live ClickOnce install and update under MetalSharp-Wine"
+      ]
+    },
+    "scope": {
+      "artifactsReviewed": [
+        "Pinned Winetricks 20260125 source and 13 MTGO-reachable packages",
+        "MetalSharp-Wine v7.0 tag snapshot and approved ARM64 ZIP",
+        "Daybreak MTGO 3.4.160.4716 signed manifests and 1,034 client files",
+        "Four Microsoft ClickOnce repair binaries from the .NET Framework 4.0 installer",
+        "See artifacts/supplier-evidence for full manifest payload digests, scanner logs and component advisory evidence."
+      ],
+      "excludePaths": [],
+      "includePaths": [
+        "."
+      ],
+      "limitations": [
+        "Winetricks has about 550 declared verbs and supports user-defined verbs. Only the shared script paths and MTGO's four invoked verbs were traced.",
+        "Full native and proprietary dependency source and a reproducible source-to-binary build were unavailable. The Wine/FEX review considered supplier packaging and representative ARM64 patches. Advisory sampling was not a complete SBOM assessment.",
+        "No disposable Apple Silicon macOS runtime was available for exact MetalSharp-Wine installation and update testing. The Microsoft ClickOnce implementation remains outside full source access.",
+        "ClamAV certificate shortcuts were disabled for the completed Wine bundle and .NET executable checks. A supplemental stricter client pass reached time limits on MTGO.exe, Card.dll, and WotC.MtGO.Client.Model.Home.dll. The normal 1,048-file Winetricks and client batch reported zero detections. Full recursive .NET unpacking was time-limited, and four ClickOnce repair entries were independently extracted and inspected."
+      ],
+      "runtimeStatus": "Offline artifact inspection and scanner tests. Supplier installers, MTGO, and Wine were not executed.",
+      "summary": "Supplier audit for commercial MTGO deployment. Covers pinned Winetricks and the MetalSharp-Wine tag source with supplemental package integrity, known-malware scanning, component advisory sampling, and Daybreak ClickOnce artifact checks.",
+      "validationMode": "Independent static source review, cryptographic signature and hash checks, and offline ClamAV scanning."
+    },
+    "sealedAt": "2026-11-18T21:08:20.922109Z",
+    "startedAt": "2026-11-18T20:29:53.027799Z",
+    "status": "completed",
+    "target": {
+      "displayName": "source",
+      "kind": "directory_snapshot",
+      "snapshotDigest": "codex-security-snapshot/v1:sha256:c0ace8b20d06ced91fc9bb7ff77ea1cdfe96ddd588cdc99620c6322c5c3ba2ee",
+      "targetId": "target_sha256_f5448cfe579369fbecca3ef39e49474ae8224be50372730978a008e2213901ea"
+    },
+    "threatModel": {
+      "content": "# MTGO supplier audit threat model\n\nThe pinned Winetricks script runs with the installing macOS account's authority. Its MTGO call graph includes fonts, .NET installation, Windows version and sound settings. Mutable asset hosts, inherited environment, cached files and optional Winetricks execution modes are distinct trust boundaries.\n\nThe signed and pinned MetalSharp-Wine bundle loads native and translated code. Its packaging scripts bring in source dependencies, prebuilt redistributables and compatibility components under supplier build authority. This review looks for provenance gaps and unexpected behavior in the tag source and relevant patch stack. The original bundle and its nested files are inspected as data.\n\nClickOnce receives deployment and application manifests and installs publisher-selected payloads under Wine. Daybreak's HTTPS origin, manifest signatures, file hashes, and the declared update provider are separate trust controls. No exploitation or vendor code execution is within the offline source scan. Runtime validation requires an isolated Apple Silicon macOS environment with the pinned runtime.",
+      "format": "markdown",
+      "origin": "generated"
+    }
+  },
+  "schemaVersion": "1.0"
+}
